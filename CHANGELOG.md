@@ -1,5 +1,21 @@
 # Changes
 
+## 1.5.0, 3 December 2026
+
+Five new folders, all CC BY 4.0. Each is a table the site already offered as a download from its own page:
+
+- `bible-by-the-numbers`: chapters, verses and words in every book of the Bible. The 66 books every church keeps are counted in the King James Version, the Berean Standard Bible and the original Hebrew, Aramaic and Greek; the books Catholic and Orthodox Bibles add are counted in the World English Bible. Each row says which churches keep the book and how long it takes to read. It is the data behind [Bible by the Numbers](https://christianpure.com/bible-by-the-numbers/).
+- `bible-authors`: who wrote each of the 73 books and when, by tradition and by scholars, side by side, with why they differ and the sources for both. It is the data behind [Who Wrote the Bible, and When?](https://christianpure.com/learn/bible-authors/)
+- `bible-translations`: 28 English Bibles, with who made each and when, where it stands between word for word and paraphrase, the texts it was translated from, and how much of it may be quoted without asking, each rule linked to its holder's page. It is the data behind [Which Bible?](https://christianpure.com/bible-translation-chart/)
+- `bible-sayings`: 100 sayings people take to be from the Bible, such as "God helps those who help themselves": whether each is in the Bible, the verses that have it or come closest, and where the wording comes from. It is the data behind [Is That in the Bible?](https://christianpure.com/is-that-in-the-bible/)
+- `public-domain-hymns`: 20 hymns and carols first published from 1928 to 1931, with the day each becomes free to print in the United States, who wrote it and what stays protected. Twelve, among them Morning Has Broken, become free on 1 January 2027. Titles and first lines only. It is the data behind [Hymns Newly Free to Print](https://christianpure.com/public-domain-hymns/).
+
+A correction in one folder:
+
+- `bible-natural-events`: three source entries are fixed. Two journal papers on Hezekiah's shadow and the Amos eclipse (Bosanquet 1855; Stephenson 1975) now link to their DOIs in place of a publisher page and a library record that refused automated checks, and one news article on the Joshua eclipse now carries its real title. No event, grade or figure changed.
+
+The other eight folders have not changed apart from their version number.
+
 ## 1.4.1, 23 November 2026
 
 Wording only. The descriptions of `jerusalem-sky` and `easter-moons`, here and on Zenodo, now open with the question each folder answers: on which day and weekday Passover fell in a given year, and why Western and Orthodox Easter fall on different days. No data changed, apart from the version number in each file.

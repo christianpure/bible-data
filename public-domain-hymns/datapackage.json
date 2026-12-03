@@ -1,0 +1,197 @@
+{
+ "profile": "data-package",
+ "name": "christianpure-public-domain-hymns",
+ "title": "Hymns newly free to print in the United States, 2024 to 2027",
+ "description": "20 hymns and carols first published from 1928 to 1931, among them Morning Has Broken and Lord of All Hopefulness, with the day each becomes free to print in the United States, who wrote the words and the music, where it was first printed, when the words become free in Britain and Europe, and what stays protected. Titles and first lines only, no hymn texts. It is the data behind https://christianpure.com/public-domain-hymns/. CC BY 4.0.",
+ "version": "1.5.0",
+ "created": "2026-12-03T00:00:00Z",
+ "homepage": "https://christianpure.com/public-domain-hymns/",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0 International"
+  }
+ ],
+ "contributors": [
+  {
+   "title": "Christian Pure",
+   "role": "author",
+   "path": "https://christianpure.com/"
+  }
+ ],
+ "keywords": [
+  "hymns",
+  "carols",
+  "public domain",
+  "copyright",
+  "Public Domain Day",
+  "church music",
+  "worship"
+ ],
+ "sources": [
+  {
+   "title": "Scans of the first printings at the Internet Archive and other proof, named in the column evidence",
+   "path": "https://archive.org/"
+  }
+ ],
+ "resources": [
+  {
+   "name": "public-domain-hymns",
+   "path": "public-domain-hymns.csv",
+   "profile": "tabular-data-resource",
+   "title": "Hymns",
+   "description": "One row per hymn.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "header": true
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "free_in_us_from",
+      "type": "date",
+      "description": "The day the hymn as first published became, or becomes, free to print in the United States: 1 January of the 96th year after it was published.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "first_published",
+      "type": "integer",
+      "description": "The year it was first published.",
+      "constraints": {
+       "required": true,
+       "minimum": 1900,
+       "maximum": 2000
+      }
+     },
+     {
+      "name": "title",
+      "type": "string",
+      "description": "The hymn's title.",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "first_line",
+      "type": "string",
+      "description": "Its first line. Empty for two hymns."
+     },
+     {
+      "name": "language",
+      "type": "string",
+      "description": "Language of the words, as an ISO 639-1 code.",
+      "constraints": {
+       "required": true,
+       "pattern": "[a-z]{2}"
+      }
+     },
+     {
+      "name": "words_by",
+      "type": "string",
+      "description": "Who wrote the words, with years of birth and death where known.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "tune",
+      "type": "string",
+      "description": "The name of the tune, where it has one."
+     },
+     {
+      "name": "music_by",
+      "type": "string",
+      "description": "Who wrote or arranged the music."
+     },
+     {
+      "name": "first_printed_in",
+      "type": "string",
+      "description": "The book or sheet it was first printed in, or its copyright registration.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "place",
+      "type": "string",
+      "description": "Where that was published."
+     },
+     {
+      "name": "number",
+      "type": "integer",
+      "description": "Its number in that book.",
+      "constraints": {
+       "minimum": 1
+      }
+     },
+     {
+      "name": "us_words_free",
+      "type": "string",
+      "description": "The year the words became or become free in the United States, or \"already free\".",
+      "constraints": {
+       "required": true,
+       "pattern": "[0-9]{4}|already free"
+      }
+     },
+     {
+      "name": "us_tune_free",
+      "type": "string",
+      "description": "The same for the tune as printed there.",
+      "constraints": {
+       "required": true,
+       "pattern": "[0-9]{4}|already free"
+      }
+     },
+     {
+      "name": "uk_eu_words_free",
+      "type": "string",
+      "description": "The year the words became or become free in Britain and the European Union (70 years after the writer's death), \"already free\", or \"not known\" where the writer's year of death is not known.",
+      "constraints": {
+       "required": true,
+       "pattern": "[0-9]{4}|already free|not known"
+      }
+     },
+     {
+      "name": "still_protected",
+      "type": "string",
+      "description": "What stays protected after that day: later versions, arrangements, and rights outside the United States.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "evidence",
+      "type": "string",
+      "description": "Scans of the first printing and other proof, as addresses separated by \"; \".",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "checked",
+      "type": "date",
+      "description": "The day the row was last checked.",
+      "constraints": {
+       "required": true
+      }
+     }
+    ],
+    "primaryKey": [
+     "title"
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  }
+ ]
+}

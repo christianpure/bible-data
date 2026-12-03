@@ -56,7 +56,7 @@ Version 1.1.0 (23 November 2026) switched the eclipse figures from this project'
 ## Gaps
 
 - **EMME14**, the Earthquake Model of the Middle East catalogue, offers no bulk download. Rows cite its entries only through the published literature.
-- All 218 source links were checked. Every DOI is registered. Four other links refuse automated checks and still need opening by hand before release: two news articles on the Joshua eclipse, a Cambridge journal page and a Tübingen library record for Hezekiah.
+- All 218 source links were checked. Every DOI is registered. Two news articles on the Joshua eclipse refuse automated checks and were opened by hand on 23 November 2026. Two journal papers on Hezekiah's shadow now link to their DOIs, whose publication records were checked in Crossref; neither paper was read.
 - The places are those of the Christian Pure Bible places list; where a passage names a region (Canaan, Egypt), the point is the region's middle, and distances from it mean little.
 
 ## Fields

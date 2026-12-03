@@ -1,0 +1,250 @@
+{
+ "profile": "data-package",
+ "name": "christianpure-bible-translations",
+ "title": "English Bible translations: method, source texts and how much you may quote",
+ "description": "28 English Bibles, the Geneva Bible of 1560 the oldest: when each came out and who made it, where it stands between word for word and paraphrase, the Hebrew and Greek texts it was translated from, the churches that use it, where it can be read free, and how much of it may be quoted without asking, with the holder's page and the day it was read. It is the data behind https://christianpure.com/bible-translation-chart/. CC BY 4.0.",
+ "version": "1.5.0",
+ "created": "2026-12-03T00:00:00Z",
+ "homepage": "https://christianpure.com/bible-translation-chart/",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0 International"
+  }
+ ],
+ "contributors": [
+  {
+   "title": "Christian Pure",
+   "role": "author",
+   "path": "https://christianpure.com/"
+  }
+ ],
+ "keywords": [
+  "Bible",
+  "Bible translations",
+  "English Bible",
+  "copyright",
+  "quotation permissions",
+  "translation method"
+ ],
+ "sources": [
+  {
+   "title": "Each publisher's or holder's own pages, named in the columns permissions_page and sources",
+   "path": "https://christianpure.com/bible-translation-chart/"
+  }
+ ],
+ "resources": [
+  {
+   "name": "bible-translations",
+   "path": "bible-translations.csv",
+   "profile": "tabular-data-resource",
+   "title": "English Bibles",
+   "description": "One row per Bible.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "header": true
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "description": "A short key for the Bible.",
+      "constraints": {
+       "required": true,
+       "unique": true,
+       "pattern": "[a-z0-9-]+"
+      }
+     },
+     {
+      "name": "abbreviation",
+      "type": "string",
+      "description": "Its usual abbreviation.",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Its full name.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "first_complete_bible",
+      "type": "integer",
+      "description": "The year the whole Bible first came out.",
+      "constraints": {
+       "required": true,
+       "minimum": 1500,
+       "maximum": 2100
+      }
+     },
+     {
+      "name": "current_text",
+      "type": "integer",
+      "description": "The year of the text now in print, where it has been revised.",
+      "constraints": {
+       "minimum": 1500,
+       "maximum": 2100
+      }
+     },
+     {
+      "name": "made_by",
+      "type": "string",
+      "description": "Who made it, and who holds it now.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "place_1_word_for_word_to_7_paraphrase",
+      "type": "integer",
+      "description": "Where it stands between word for word (1) and paraphrase (7), our reading of its makers' stated method.",
+      "constraints": {
+       "required": true,
+       "minimum": 1,
+       "maximum": 7
+      }
+     },
+     {
+      "name": "place_name",
+      "type": "string",
+      "description": "The same place in words.",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "Word for word",
+        "Mostly word for word",
+        "Leaning word for word",
+        "Between the two",
+        "Leaning thought for thought",
+        "Thought for thought",
+        "Paraphrase"
+       ]
+      }
+     },
+     {
+      "name": "method_in_makers_words",
+      "type": "string",
+      "description": "How its makers describe their method.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "old_testament_source",
+      "type": "string",
+      "description": "The text the Old Testament was translated from.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "new_testament_source",
+      "type": "string",
+      "description": "The text the New Testament was translated from.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "books",
+      "type": "string",
+      "description": "How many books it has, and whether editions with more books exist.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "churches_that_use_or_approve_it",
+      "type": "string",
+      "description": "Churches that have approved it or use it in worship, where we found one.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "free_to_read_online",
+      "type": "string",
+      "description": "\"yes\" where the whole text can be read online without paying.",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "yes",
+        "no"
+       ]
+      }
+     },
+     {
+      "name": "free_to_read_online_at",
+      "type": "string",
+      "description": "Where.",
+      "format": "uri"
+     },
+     {
+      "name": "quote_without_asking",
+      "type": "string",
+      "description": "How much may be quoted without asking the holder, in a few words.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "quote_conditions",
+      "type": "string",
+      "description": "The holder's conditions, in our words.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "credit_line",
+      "type": "string",
+      "description": "The credit line the holder asks for, copied word for word from its page. Empty where it prints none, or one notice for several Bibles."
+     },
+     {
+      "name": "permissions_page",
+      "type": "string",
+      "description": "The holder's page that states the rule.",
+      "constraints": {
+       "required": true
+      },
+      "format": "uri"
+     },
+     {
+      "name": "permissions_read_on",
+      "type": "date",
+      "description": "The day we read that page.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "sources",
+      "type": "string",
+      "description": "The pages the row was written from, separated by \" | \".",
+      "constraints": {
+       "required": true
+      }
+     }
+    ],
+    "primaryKey": [
+     "id"
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  }
+ ]
+}

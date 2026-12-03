@@ -1,0 +1,306 @@
+{
+ "profile": "data-package",
+ "name": "christianpure-bible-by-the-numbers",
+ "title": "The Bible by the numbers: chapters, verses and words in every book",
+ "description": "Every book of the Bible with its chapters, verses and words: the 66 books every church keeps, counted in the King James Version, the Berean Standard Bible and the original Hebrew, Aramaic and Greek, and the books and longer Greek forms that Catholic and Orthodox Bibles add, counted in the World English Bible, with the churches that keep each book and the minutes it takes to read. It is the data behind https://christianpure.com/bible-by-the-numbers/. CC BY 4.0.",
+ "version": "1.5.0",
+ "created": "2026-12-03T00:00:00Z",
+ "homepage": "https://christianpure.com/bible-by-the-numbers/",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0 International"
+  }
+ ],
+ "contributors": [
+  {
+   "title": "Christian Pure",
+   "role": "author",
+   "path": "https://christianpure.com/"
+  }
+ ],
+ "keywords": [
+  "Bible",
+  "Bible statistics",
+  "word counts",
+  "chapters",
+  "verses",
+  "canon",
+  "deuterocanonical books"
+ ],
+ "sources": [
+  {
+   "title": "King James Version, 1769 Oxford text, eBible.org (public domain)",
+   "path": "https://ebible.org/"
+  },
+  {
+   "title": "Berean Standard Bible (public domain)",
+   "path": "https://berean.bible/"
+  },
+  {
+   "title": "World English Bible, eBible.org (public domain)",
+   "path": "https://ebible.org/"
+  },
+  {
+   "title": "Westminster Leningrad Codex 4.20, Open Scriptures Hebrew Bible (text public domain; word division CC BY 4.0)",
+   "path": "https://github.com/openscriptures/morphhb"
+  },
+  {
+   "title": "SBL Greek New Testament 1.2 (CC BY 4.0, Society of Biblical Literature and Logos Bible Software)",
+   "path": "https://github.com/LogosBible/SBLGNT"
+  }
+ ],
+ "resources": [
+  {
+   "name": "books",
+   "path": "books.csv",
+   "profile": "tabular-data-resource",
+   "title": "Books",
+   "description": "One row per book.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "header": true
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "order",
+      "type": "integer",
+      "description": "Place in the table: 1 to 66 in the order of Protestant Bibles, then 67 to 86, the books only some churches keep.",
+      "constraints": {
+       "required": true,
+       "unique": true,
+       "minimum": 1
+      }
+     },
+     {
+      "name": "book",
+      "type": "string",
+      "description": "Name of the book in English.",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "testament",
+      "type": "string",
+      "description": "\"Old\" or \"New\" for the 66 books every church keeps; \"Old (some churches)\" for the others.",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "Old",
+        "New",
+        "Old (some churches)"
+       ]
+      }
+     },
+     {
+      "name": "chapters",
+      "type": "integer",
+      "description": "Chapters. For books 67 to 86, as the World English Bible divides them; empty where it does not print the book.",
+      "constraints": {
+       "minimum": 1
+      }
+     },
+     {
+      "name": "verses",
+      "type": "integer",
+      "description": "Verses, counted the same way.",
+      "constraints": {
+       "minimum": 1
+      }
+     },
+     {
+      "name": "words_kjv",
+      "type": "integer",
+      "description": "Words in the King James Version (1769 Oxford text), psalm titles included. Books 1 to 66 only.",
+      "constraints": {
+       "minimum": 1
+      }
+     },
+     {
+      "name": "words_bsb",
+      "type": "integer",
+      "description": "Words in the Berean Standard Bible. Books 1 to 66 only.",
+      "constraints": {
+       "minimum": 1
+      }
+     },
+     {
+      "name": "words_original",
+      "type": "integer",
+      "description": "Words in the original language: the Westminster Leningrad Codex for the Old Testament, the SBL Greek New Testament for the New. Books 1 to 66 only.",
+      "constraints": {
+       "minimum": 1
+      }
+     },
+     {
+      "name": "original_language",
+      "type": "string",
+      "description": "The language the book was written in. Books 1 to 66 only.",
+      "constraints": {
+       "enum": [
+        "Hebrew",
+        "Hebrew and Aramaic",
+        "Greek"
+       ]
+      }
+     },
+     {
+      "name": "aramaic_words",
+      "type": "integer",
+      "description": "How many of the original words are Aramaic. Books 1 to 66 only.",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "words_web",
+      "type": "integer",
+      "description": "Words in the World English Bible, the one free English Bible that prints the books Catholic and Orthodox Bibles add. Empty where it does not print the book.",
+      "constraints": {
+       "minimum": 1
+      }
+     },
+     {
+      "name": "kept_by",
+      "type": "string",
+      "description": "The churches whose Bible has the book: \"All churches\", or a list separated by \"; \".",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "minutes_to_read",
+      "type": "integer",
+      "description": "Minutes to read the book silently at 238 words a minute: the Berean Standard Bible's words for books 1 to 66, the World English Bible's for the others.",
+      "constraints": {
+       "minimum": 1
+      }
+     }
+    ],
+    "primaryKey": [
+     "order"
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "totals",
+   "path": "totals.csv",
+   "profile": "tabular-data-resource",
+   "title": "Totals",
+   "description": "One row per Bible: the 66 books, and each church's whole Bible.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "header": true
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "bible",
+      "type": "string",
+      "description": "Which Bible the row adds up: the 66 books every church keeps, or one church's whole Bible.",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "books",
+      "type": "integer",
+      "description": "How many books that Bible has.",
+      "constraints": {
+       "required": true,
+       "minimum": 66
+      }
+     },
+     {
+      "name": "chapters",
+      "type": "integer",
+      "description": "Chapters in all. Empty for the Ethiopian Orthodox Bible, four of whose books the World English Bible does not print.",
+      "constraints": {
+       "minimum": 1
+      }
+     },
+     {
+      "name": "verses",
+      "type": "integer",
+      "description": "Verses in all.",
+      "constraints": {
+       "minimum": 1
+      }
+     },
+     {
+      "name": "words_kjv",
+      "type": "integer",
+      "description": "Words in the King James Version. The 66 books only.",
+      "constraints": {
+       "minimum": 1
+      }
+     },
+     {
+      "name": "words_bsb",
+      "type": "integer",
+      "description": "Words in the Berean Standard Bible. The 66 books only.",
+      "constraints": {
+       "minimum": 1
+      }
+     },
+     {
+      "name": "words_original",
+      "type": "integer",
+      "description": "Words in Hebrew, Aramaic and Greek. The 66 books only.",
+      "constraints": {
+       "minimum": 1
+      }
+     },
+     {
+      "name": "aramaic_words",
+      "type": "integer",
+      "description": "How many of those are Aramaic. The 66 books only.",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "words_web",
+      "type": "integer",
+      "description": "Words in the World English Bible.",
+      "constraints": {
+       "minimum": 1
+      }
+     },
+     {
+      "name": "minutes_to_read",
+      "type": "integer",
+      "description": "Minutes to read it silently at 238 words a minute.",
+      "constraints": {
+       "minimum": 1
+      }
+     }
+    ],
+    "primaryKey": [
+     "bible"
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  }
+ ]
+}

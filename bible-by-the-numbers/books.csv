@@ -1,0 +1,87 @@
+order,book,testament,chapters,verses,words_kjv,words_bsb,words_original,original_language,aramaic_words,words_web,kept_by,minutes_to_read
+1,Genesis,Old,50,1533,38262,34977,20612,Hebrew and Aramaic,2,35642,All churches,147
+2,Exodus,Old,40,1213,32685,29004,16713,Hebrew,0,30528,All churches,122
+3,Leviticus,Old,27,859,24541,21977,11950,Hebrew,0,23187,All churches,92
+4,Numbers,Old,36,1288,32896,28574,16413,Hebrew,0,30782,All churches,120
+5,Deuteronomy,Old,34,959,28352,25745,14294,Hebrew,0,26826,All churches,108
+6,Joshua,Old,24,658,18854,16282,10051,Hebrew,0,17611,All churches,68
+7,Judges,Old,21,618,18966,16717,9885,Hebrew,0,17751,All churches,70
+8,Ruth,Old,4,85,2574,2378,1294,Hebrew,0,2418,All churches,10
+9,1 Samuel,Old,31,810,25048,22568,13264,Hebrew,0,23323,All churches,95
+10,2 Samuel,Old,24,695,20600,18695,11039,Hebrew,0,19309,All churches,79
+11,1 Kings,Old,22,816,24513,22314,13140,Hebrew,0,22812,All churches,94
+12,2 Kings,Old,25,719,23517,21755,12281,Hebrew,0,21961,All churches,91
+13,1 Chronicles,Old,29,942,20365,18505,10747,Hebrew,0,19037,All churches,78
+14,2 Chronicles,Old,36,822,26069,23937,13316,Hebrew,0,24316,All churches,101
+15,Ezra,Old,10,280,7440,6496,3754,Hebrew and Aramaic,1212,7023,All churches,27
+16,Nehemiah,Old,13,406,10480,9503,5312,Hebrew,0,9982,All churches,40
+17,Esther,Old,10,167,5633,5106,3045,Hebrew,0,5406,All churches,21
+18,Job,Old,42,1070,18098,16612,8343,Hebrew,0,17638,All churches,70
+19,Psalms,Old,150,2461,43716,40505,19587,Hebrew,0,41314,All churches,170
+20,Proverbs,Old,31,915,15038,14123,6915,Hebrew,0,14450,All churches,59
+21,Ecclesiastes,Old,12,222,5579,5173,2987,Hebrew,0,5485,All churches,22
+22,Song of Songs,Old,8,117,2658,2538,1251,Hebrew,0,2552,All churches,11
+23,Isaiah,Old,66,1292,37036,34001,16932,Hebrew,0,35140,All churches,143
+24,Jeremiah,Old,52,1364,42654,39623,21836,Hebrew and Aramaic,15,40445,All churches,166
+25,Lamentations,Old,5,154,3411,3218,1542,Hebrew,0,3368,All churches,14
+26,Ezekiel,Old,48,1273,39401,35975,18730,Hebrew,0,37457,All churches,151
+27,Daniel,Old,12,357,11602,10624,5919,Hebrew and Aramaic,3599,11277,All churches,45
+28,Hosea,Old,14,197,5174,4893,2381,Hebrew,0,5004,All churches,21
+29,Joel,Old,3,73,2033,1853,957,Hebrew,0,1903,All churches,8
+30,Amos,Old,9,146,4216,3868,2042,Hebrew,0,3987,All churches,16
+31,Obadiah,Old,1,21,669,614,291,Hebrew,0,615,All churches,3
+32,Jonah,Old,4,48,1320,1227,688,Hebrew,0,1250,All churches,5
+33,Micah,Old,7,105,3152,2886,1396,Hebrew,0,2919,All churches,12
+34,Nahum,Old,3,47,1284,1142,558,Hebrew,0,1189,All churches,5
+35,Habakkuk,Old,3,56,1475,1347,671,Hebrew,0,1367,All churches,6
+36,Zephaniah,Old,3,53,1616,1498,767,Hebrew,0,1521,All churches,6
+37,Haggai,Old,2,38,1130,1048,600,Hebrew,0,1015,All churches,4
+38,Zechariah,Old,14,211,6443,5805,3128,Hebrew,0,5923,All churches,24
+39,Malachi,Old,4,55,1781,1715,876,Hebrew,0,1664,All churches,7
+40,Matthew,New,28,1071,23684,22196,18329,Greek,0,22831,All churches,93
+41,Mark,New,16,678,15166,13835,11286,Greek,0,14275,All churches,58
+42,Luke,New,24,1151,25939,23900,19446,Greek,0,24411,All churches,100
+43,John,New,21,879,19094,18433,15625,Greek,0,18696,All churches,77
+44,Acts,New,28,1007,24248,22468,18412,Greek,0,23141,All churches,94
+45,Romans,New,16,433,9422,9405,7055,Greek,0,9434,All churches,40
+46,1 Corinthians,New,16,437,9462,9252,6812,Greek,0,9353,All churches,39
+47,2 Corinthians,New,13,257,6065,5999,4473,Greek,0,6080,All churches,25
+48,Galatians,New,6,149,3084,3087,2226,Greek,0,3121,All churches,13
+49,Ephesians,New,6,155,3022,3006,2416,Greek,0,3084,All churches,13
+50,Philippians,New,4,104,2183,2163,1626,Greek,0,2219,All churches,9
+51,Colossians,New,4,95,1981,1973,1580,Greek,0,1990,All churches,8
+52,1 Thessalonians,New,5,89,1837,1858,1473,Greek,0,1836,All churches,8
+53,2 Thessalonians,New,3,47,1022,1043,820,Greek,0,1036,All churches,4
+54,1 Timothy,New,6,113,2247,2330,1591,Greek,0,2269,All churches,10
+55,2 Timothy,New,4,83,1669,1644,1235,Greek,0,1613,All churches,7
+56,Titus,New,3,46,896,918,659,Greek,0,904,All churches,4
+57,Philemon,New,1,25,430,452,334,Greek,0,445,All churches,2
+58,Hebrews,New,13,303,6899,6770,4935,Greek,0,6876,All churches,28
+59,James,New,5,108,2304,2243,1739,Greek,0,2251,All churches,9
+60,1 Peter,New,5,105,2476,2372,1678,Greek,0,2418,All churches,10
+61,2 Peter,New,3,61,1553,1532,1098,Greek,0,1516,All churches,6
+62,1 John,New,5,105,2517,2505,2137,Greek,0,2455,All churches,11
+63,2 John,New,1,13,298,296,245,Greek,0,296,All churches,1
+64,3 John,New,1,14,294,309,219,Greek,0,292,All churches,1
+65,Jude,New,1,25,608,607,459,Greek,0,606,All churches,3
+66,Revelation,New,22,404,11995,11301,9833,Greek,0,11375,All churches,47
+67,Tobit,Old (some churches),14,244,,,,,,6746,Catholic; Greek Orthodox; Russian Orthodox; Ethiopian Orthodox,28
+68,Judith,Old (some churches),16,339,,,,,,10936,Catholic; Greek Orthodox; Russian Orthodox; Ethiopian Orthodox,46
+69,Wisdom,Old (some churches),19,436,,,,,,10271,Catholic; Greek Orthodox; Russian Orthodox; Ethiopian Orthodox,43
+70,Sirach,Old (some churches),51,1383,,,,,,26297,Catholic; Greek Orthodox; Russian Orthodox; Ethiopian Orthodox,110
+71,Baruch,Old (some churches),6,213,,,,,,4999,Catholic; Greek Orthodox; Russian Orthodox; Ethiopian Orthodox,21
+72,Letter of Jeremiah,Old (some churches),,,,,,,,,Catholic; Greek Orthodox; Russian Orthodox; Ethiopian Orthodox,
+73,1 Maccabees,Old (some churches),16,924,,,,,,22144,Catholic; Greek Orthodox; Russian Orthodox,93
+74,2 Maccabees,Old (some churches),15,555,,,,,,16604,Catholic; Greek Orthodox; Russian Orthodox,70
+75,Esther (Greek),Old (some churches),10,205,,,,,,7141,Catholic; Greek Orthodox; Russian Orthodox; Ethiopian Orthodox,30
+76,Daniel (Greek),Old (some churches),14,530,,,,,,14990,Catholic; Greek Orthodox; Russian Orthodox; Ethiopian Orthodox,63
+77,1 Esdras,Old (some churches),9,448,,,,,,11243,Greek Orthodox; Russian Orthodox; Ethiopian Orthodox,47
+78,3 Maccabees,Old (some churches),7,228,,,,,,6604,Greek Orthodox; Russian Orthodox,28
+79,Psalm 151,Old (some churches),1,7,,,,,,124,Greek Orthodox; Russian Orthodox; Ethiopian Orthodox,1
+80,Prayer of Manasseh,Old (some churches),1,15,,,,,,417,Greek Orthodox; Russian Orthodox; Ethiopian Orthodox,2
+81,2 Esdras,Old (some churches),16,944,,,,,,22032,Russian Orthodox; Ethiopian Orthodox,93
+82,4 Maccabees,Old (some churches),18,484,,,,,,10113,Greek Orthodox (appendix),42
+83,Enoch,Old (some churches),,,,,,,,,Ethiopian Orthodox,
+84,Jubilees,Old (some churches),,,,,,,,,Ethiopian Orthodox,
+85,1 Meqabyan,Old (some churches),,,,,,,,,Ethiopian Orthodox,
+86,4 Baruch,Old (some churches),,,,,,,,,Ethiopian Orthodox,

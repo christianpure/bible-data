@@ -190,7 +190,7 @@ Every check in `CHECKS.md` passed before release. In short:
 
 ## How to cite
 
-> Christian Pure. *The sky over Jerusalem: months, Passover and eclipses, 1000 BC to AD 135.* In *Bible Data from Christian Pure*, version 1.4.1, 23 November 2026. https://doi.org/10.5281/zenodo.24396556.
+> Christian Pure. *The sky over Jerusalem: months, Passover and eclipses, 1000 BC to AD 135.* In *Bible Data from Christian Pure*, version 1.5.0, 3 December 2026. https://doi.org/10.5281/zenodo.24396556.
 
 That DOI always points to the latest version. The data first appeared in version 1.4.0, https://doi.org/10.5281/zenodo.24468741; version 1.4.1 changed only the wording of the descriptions.
 

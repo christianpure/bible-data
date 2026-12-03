@@ -3,7 +3,7 @@ message: "If you use this data, we'd be grateful if you cited it as below. A cre
 type: dataset
 title: "Bible Data from Christian Pure"
 abstract: >-
-  Nine open datasets behind Christian Pure's free Bible and church tools: Paul's missionary
+  Fourteen open datasets behind Christian Pure's free Bible and church tools: Paul's missionary
   journeys (stops, legs and places, as CSV and GeoJSON); 378 saints with their feast days in
   the Western and Orthodox calendars, patronages and sources; 22 Christian churches and
   traditions, and Protestants in general, on 55 questions, each answered from the church's
@@ -13,13 +13,16 @@ abstract: >-
   against the scientific record and graded; the sky over Jerusalem from 1000 BC to AD 135, with
   the start of every Hebrew month by crescent sighting, the date and weekday of Passover in every
   year and every eclipse seen from Jerusalem, Samaria and Nineveh; and the church's Easter full moon
-  beside the real one for every year from AD 325 to 2100.
+  beside the real one for every year from AD 325 to 2100; chapters, verses and words in every
+  book of the Bible; who wrote each book and when, by tradition and by scholars; 28 English Bible
+  translations with their methods, source texts and quotation rules; 100 sayings checked against
+  the Bible; and 20 hymns newly free to print in the United States.
 authors:
   - name: "Christian Pure"
     website: "https://christianpure.com/"
 doi: "10.5281/zenodo.24396556"
-version: "1.4.1"
-date-released: "2026-11-23"
+version: "1.5.0"
+date-released: "2026-12-03"
 license:
   - CC-BY-4.0
   - CC-BY-SA-4.0
@@ -39,6 +42,11 @@ keywords:
   - computus
   - Bible geography
   - topical Bible
+  - Bible statistics
+  - Bible translations
+  - biblical authorship
+  - hymns
+  - public domain
   - open data
   - Passover
   - Hebrew calendar

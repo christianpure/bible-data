@@ -1,0 +1,223 @@
+{
+ "profile": "data-package",
+ "name": "christianpure-bible-authors",
+ "title": "Who wrote each book of the Bible, and when: tradition and scholars side by side",
+ "description": "For each of the 73 books of the Catholic Bible, 66 of them shared with Protestant Bibles: who tradition says wrote it and when, who scholars now say wrote it and when, why the two differ, and the sources for both. Dates are given in words and as a range of years. It is the data behind https://christianpure.com/learn/bible-authors/. CC BY 4.0.",
+ "version": "1.5.0",
+ "created": "2026-12-03T00:00:00Z",
+ "homepage": "https://christianpure.com/learn/bible-authors/",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0 International"
+  }
+ ],
+ "contributors": [
+  {
+   "title": "Christian Pure",
+   "role": "author",
+   "path": "https://christianpure.com/"
+  }
+ ],
+ "keywords": [
+  "Bible",
+  "authorship",
+  "biblical criticism",
+  "tradition",
+  "dating",
+  "Old Testament",
+  "New Testament"
+ ],
+ "sources": [
+  {
+   "title": "New American Bible, Revised Edition, introductions to the books",
+   "path": "https://bible.usccb.org/bible"
+  },
+  {
+   "title": "Catholic Encyclopedia (1907–1912)",
+   "path": "https://www.newadvent.org/cathen/"
+  },
+  {
+   "title": "Babylonian Talmud, Bava Batra 14b–15a, William Davidson translation",
+   "path": "https://www.sefaria.org/Bava_Batra.14b"
+  }
+ ],
+ "resources": [
+  {
+   "name": "bible-authors",
+   "path": "bible-authors.csv",
+   "profile": "tabular-data-resource",
+   "title": "Books and their authors",
+   "description": "One row per book.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "header": true
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "catholic_order",
+      "type": "integer",
+      "description": "Place of the book in Catholic Bibles, 1 to 73.",
+      "constraints": {
+       "required": true,
+       "unique": true,
+       "minimum": 1,
+       "maximum": 73
+      }
+     },
+     {
+      "name": "protestant_order",
+      "type": "integer",
+      "description": "Place of the book in Protestant Bibles, 1 to 66. Empty for the seven books Protestant Bibles leave out.",
+      "constraints": {
+       "minimum": 1,
+       "maximum": 66
+      }
+     },
+     {
+      "name": "book",
+      "type": "string",
+      "description": "Name of the book in English.",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "testament",
+      "type": "string",
+      "description": "Old Testament or New Testament.",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "Old Testament",
+        "New Testament"
+       ]
+      }
+     },
+     {
+      "name": "section",
+      "type": "string",
+      "description": "The part of the Bible the book belongs to, as our page groups it.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "tradition_author",
+      "type": "string",
+      "description": "Who Jewish and Christian tradition says wrote it.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "tradition_date",
+      "type": "string",
+      "description": "When tradition says it was written, in words.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "tradition_from_year",
+      "type": "integer",
+      "description": "First year of that date. Negative years are BC. Empty where tradition gives no date.",
+      "constraints": {
+       "minimum": -2000,
+       "maximum": 300
+      }
+     },
+     {
+      "name": "tradition_to_year",
+      "type": "integer",
+      "description": "Last year of that date.",
+      "constraints": {
+       "minimum": -2000,
+       "maximum": 300
+      }
+     },
+     {
+      "name": "tradition_sources",
+      "type": "string",
+      "description": "The sources for the traditional view, each as a title and its address in angle brackets, separated by \" | \".",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "scholars_author",
+      "type": "string",
+      "description": "Who most scholars now say wrote it.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "scholars_date",
+      "type": "string",
+      "description": "When scholars say it was written, in words.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "scholars_from_year",
+      "type": "integer",
+      "description": "First year of that date. Negative years are BC. Empty where scholars give no date.",
+      "constraints": {
+       "minimum": -2000,
+       "maximum": 300
+      }
+     },
+     {
+      "name": "scholars_to_year",
+      "type": "integer",
+      "description": "Last year of that date. Empty where scholars give one year or none.",
+      "constraints": {
+       "minimum": -2000,
+       "maximum": 300
+      }
+     },
+     {
+      "name": "scholars_sources",
+      "type": "string",
+      "description": "The sources for the scholars' view, written the same way.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "why_they_differ",
+      "type": "string",
+      "description": "One or two sentences on why the two views differ, or where they agree.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "checked",
+      "type": "date",
+      "description": "The day the row was last checked against its sources.",
+      "constraints": {
+       "required": true
+      }
+     }
+    ],
+    "primaryKey": [
+     "catholic_order"
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  }
+ ]
+}

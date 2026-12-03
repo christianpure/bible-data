@@ -1,0 +1,162 @@
+{
+ "profile": "data-package",
+ "name": "christianpure-bible-sayings",
+ "title": "Is that in the Bible? 100 sayings checked against the Bible",
+ "description": "100 sayings and words people take to be from the Bible, such as \"God helps those who help themselves\", \"money is the root of all evil\" and \"the rapture\": whether each is in the Bible, the verses that have it or come closest, how many verses of the King James Version and the Berean Standard Bible have it word for word, and where the wording comes from. It is the data behind https://christianpure.com/is-that-in-the-bible/. CC BY 4.0.",
+ "version": "1.5.0",
+ "created": "2026-12-03T00:00:00Z",
+ "homepage": "https://christianpure.com/is-that-in-the-bible/",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0 International"
+  }
+ ],
+ "contributors": [
+  {
+   "title": "Christian Pure",
+   "role": "author",
+   "path": "https://christianpure.com/"
+  }
+ ],
+ "keywords": [
+  "Bible",
+  "sayings",
+  "misquotations",
+  "proverbs",
+  "Bible verses",
+  "King James Version",
+  "Berean Standard Bible"
+ ],
+ "sources": [
+  {
+   "title": "King James Version, 1769 Oxford text, eBible.org (public domain)",
+   "path": "https://ebible.org/"
+  },
+  {
+   "title": "Berean Standard Bible (public domain)",
+   "path": "https://berean.bible/"
+  },
+  {
+   "title": "The page named in each row's origin_url",
+   "path": "https://christianpure.com/is-that-in-the-bible/"
+  }
+ ],
+ "resources": [
+  {
+   "name": "bible-sayings",
+   "path": "bible-sayings.csv",
+   "profile": "tabular-data-resource",
+   "title": "Sayings",
+   "description": "One row per saying.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "header": true
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "description": "A short key for the saying.",
+      "constraints": {
+       "required": true,
+       "unique": true,
+       "pattern": "[a-z0-9-]+"
+      }
+     },
+     {
+      "name": "saying",
+      "type": "string",
+      "description": "The saying or word as people quote it.",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "verdict_kind",
+      "type": "string",
+      "description": "\"not\": not in the Bible. \"close\": not in these words, but close to a verse. \"word\": in the Bible.",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "not",
+        "close",
+        "word"
+       ]
+      }
+     },
+     {
+      "name": "verdict",
+      "type": "string",
+      "description": "The answer in a sentence or two, as the page gives it.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "closest_verses",
+      "type": "string",
+      "description": "The verse or verses that have the saying or come closest, separated by \"; \"."
+     },
+     {
+      "name": "kjv_count",
+      "type": "integer",
+      "description": "How many verses of the King James Version have the saying word for word.",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "bsb_count",
+      "type": "integer",
+      "description": "How many verses of the Berean Standard Bible have it word for word.",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "origin",
+      "type": "string",
+      "description": "Where the wording comes from.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "origin_url",
+      "type": "string",
+      "description": "The page the origin was read on.",
+      "constraints": {
+       "required": true
+      },
+      "format": "uri"
+     },
+     {
+      "name": "checked",
+      "type": "string",
+      "description": "How and when the row was checked.",
+      "constraints": {
+       "required": true
+      }
+     }
+    ],
+    "primaryKey": [
+     "id"
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  }
+ ]
+}
