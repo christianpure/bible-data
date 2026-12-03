@@ -16,6 +16,8 @@ A correction in one folder:
 
 The other eight folders have not changed apart from their version number.
 
+This version's own DOI is [10.5281/zenodo.24782381](https://doi.org/10.5281/zenodo.24782381).
+
 ## 1.4.1, 23 November 2026
 
 Wording only. The descriptions of `jerusalem-sky` and `easter-moons`, here and on Zenodo, now open with the question each folder answers: on which day and weekday Passover fell in a given year, and why Western and Orthodox Easter fall on different days. No data changed, apart from the version number in each file.
