@@ -1,0 +1,415 @@
+{
+ "profile": "data-package",
+ "name": "persecution-statistics",
+ "title": "Global persecution benchmarks and Nigeria conflict zones side by side",
+ "description": "Published global Christian persecution benchmarks (7 metrics explaining why figures range from 2,424 to 5.4 billion), five published Nigeria national death counts compared with windows and definitions, and state-level EUAA/HRW conflict-zone classifications for Nigeria's 36 states and Federal Capital Territory. Third-party state-level casualty tables and individual prisoner names are intentionally omitted. Data behind https://christianpure.com/learn/muslim-persecution-christians-facts-figures/ and https://christianpure.com/learn/christian-persecution-in-nigeria-1200-churches-destroyed-annually-hundreds-killed/.",
+ "version": "1.6.0",
+ "created": "2026-12-09T00:00:00Z",
+ "homepage": "https://christianpure.com/learn/muslim-persecution-christians-facts-figures/",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0 International"
+  }
+ ],
+ "contributors": [
+  {
+   "title": "Christian Pure",
+   "role": "author",
+   "path": "https://christianpure.com/"
+  }
+ ],
+ "keywords": [
+  "persecution",
+  "religious freedom",
+  "Nigeria",
+  "conflict zones",
+  "GeoJSON"
+ ],
+ "sources": [
+  {
+   "title": "European Union Agency for Asylum, COI Report: Nigeria Security Situation (Nov 2025)",
+   "path": "https://coi.euaa.europa.eu/administration/easo/PLib/2025_11_EUAA_COI_Report_Nigeria_Security_Situation.pdf"
+  },
+  {
+   "title": "U.S. Commission on International Religious Freedom, 2026 Annual Report",
+   "path": "https://www.uscirf.gov/sites/default/files/2026-03/USCIRF_2026_AR_3326_NEW.pdf"
+  },
+  {
+   "title": "Pew Research Center, Harassment of religious groups around the world in 2023 (June 2026)",
+   "path": "https://www.pewresearch.org/religion/2026/06/15/harassment-of-religious-groups-around-the-world-in-2023/"
+  },
+  {
+   "title": "Aid to the Church in Need, Religious Freedom in the World Report 2025",
+   "path": "https://acninternational.org/religiousfreedomreport/"
+  },
+  {
+   "title": "Human Rights Watch, Political Shari'a? (2004)",
+   "path": "https://www.hrw.org/reports/2004/nigeria0904/4.htm"
+  },
+  {
+   "title": "Natural Earth 1:10m boundaries (public domain)",
+   "path": "https://www.naturalearthdata.com/"
+  }
+ ],
+ "resources": [
+  {
+   "name": "global-figures",
+   "path": "global-figures.csv",
+   "profile": "tabular-data-resource",
+   "title": "Global persecution benchmarks side by side",
+   "description": "Seven published global benchmarks with dates, scopes and methodology notes.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "header": true
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Short metric identifier.",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "metric",
+      "type": "string",
+      "description": "What is counted.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "count",
+      "type": "integer",
+      "description": "Published integer count (or whole-unit population figure).",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "scale_or_denominator",
+      "type": "string",
+      "description": "Related denominator or share where published."
+     },
+     {
+      "name": "unit",
+      "type": "string",
+      "description": "Unit of the count.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "population_scope",
+      "type": "string",
+      "description": "Population or countries covered.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "question_answered",
+      "type": "string",
+      "description": "The specific question answered by that metric.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "organization",
+      "type": "string",
+      "description": "Publishing body.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "report_title",
+      "type": "string",
+      "description": "Report title and edition.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "report_date",
+      "type": "string",
+      "description": "Publication month or date (YYYY-MM or YYYY-MM-DD).",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "period_start",
+      "type": "string",
+      "description": "Start month of data window (YYYY-MM), or empty if baseline."
+     },
+     {
+      "name": "period_end",
+      "type": "string",
+      "description": "End month of data window (YYYY-MM), or empty if baseline."
+     },
+     {
+      "name": "method_note",
+      "type": "string",
+      "description": "Scope, inclusion rule and limitations.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "source_url",
+      "type": "string",
+      "description": "Address of the cited report or documentation.",
+      "constraints": {
+       "required": true
+      },
+      "format": "uri"
+     }
+    ],
+    "primaryKey": "id",
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "nigeria-figures",
+   "path": "nigeria-figures.csv",
+   "profile": "tabular-data-resource",
+   "title": "Five national Nigeria death counts compared",
+   "description": "Published headline figures across five monitoring groups and their time windows.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "header": true
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Short identifier for the reporting body.",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "count",
+      "type": "integer",
+      "description": "Published national death figure.",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "unit",
+      "type": "string",
+      "description": "Unit of the count.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "population_scope",
+      "type": "string",
+      "description": "Whose deaths are counted.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "question_answered",
+      "type": "string",
+      "description": "Question answered by the figure.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "organization",
+      "type": "string",
+      "description": "Publishing body.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "report_title",
+      "type": "string",
+      "description": "Cited report.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "report_date",
+      "type": "string",
+      "description": "Publication month or date.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "period_start",
+      "type": "string",
+      "description": "Start month of reporting window (YYYY-MM).",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "period_end",
+      "type": "string",
+      "description": "End month of reporting window (YYYY-MM).",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "method_note",
+      "type": "string",
+      "description": "Scope, definition and methodological limitations.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "source_url",
+      "type": "string",
+      "description": "Address of the cited report or explanation.",
+      "constraints": {
+       "required": true
+      },
+      "format": "uri"
+     }
+    ],
+    "primaryKey": "id",
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "nigeria-conflict-zones",
+   "path": "nigeria-conflict-zones.csv",
+   "profile": "tabular-data-resource",
+   "title": "Nigeria conflict zones and Sharia law by state",
+   "description": "EUAA/ICG/Amnesty campaign presence and HRW Sharia criminal law across 37 states/FCT.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "header": true
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "state",
+      "type": "string",
+      "description": "Nigerian state or Federal Capital Territory.",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "boko_haram_iswap",
+      "type": "string",
+      "description": "Boko Haram / ISWAP conflict campaign: \"yes\" (core map layer), \"spread\" (secondary or newer groups) or \"no\".",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "yes",
+        "spread",
+        "no"
+       ]
+      }
+     },
+     {
+      "name": "middle_belt_raids",
+      "type": "string",
+      "description": "Middle Belt armed raids on farming villages: \"yes\", \"spread\" or \"no\".",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "yes",
+        "spread",
+        "no"
+       ]
+      }
+     },
+     {
+      "name": "northwest_kidnap_gangs",
+      "type": "string",
+      "description": "North-west banditry and ransom kidnapping: \"yes\", \"spread\" or \"no\".",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "yes",
+        "spread",
+        "no"
+       ]
+      }
+     },
+     {
+      "name": "sharia_criminal_law",
+      "type": "string",
+      "description": "Whether the state incorporates Sharia into its criminal law (\"yes\" or \"no\").",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "yes",
+        "no"
+       ]
+      }
+     },
+     {
+      "name": "evidence_sources",
+      "type": "string",
+      "description": "Cited EUAA, HRW, Amnesty or ICG documents separated by \"; \". Empty when none of the three campaigns or Sharia law apply."
+     },
+     {
+      "name": "source_urls",
+      "type": "string",
+      "description": "Official document addresses separated by \"; \"."
+     }
+    ],
+    "primaryKey": "state",
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "nigeria-conflict-zones-geojson",
+   "path": "nigeria-conflict-zones.geojson",
+   "profile": "data-resource",
+   "title": "Nigeria conflict zones as GeoJSON",
+   "description": "Natural Earth state polygons joined with the conflict-zone flags.",
+   "format": "geojson",
+   "mediatype": "application/geo+json",
+   "encoding": "utf-8"
+  }
+ ]
+}

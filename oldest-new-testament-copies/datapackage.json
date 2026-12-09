@@ -1,0 +1,415 @@
+{
+ "profile": "data-package",
+ "name": "oldest-new-testament-copies",
+ "title": "The oldest surviving manuscript of every New Testament book",
+ "description": "All 27 New Testament books paired with their oldest surviving witness, earliest witness holding at least half the book, pre-AD 300 witness counts, INTF NTVMR dates and holding institutions across the 19 featured manuscripts. It is the data behind https://christianpure.com/learn/original-bible-existence/.",
+ "version": "1.6.0",
+ "created": "2026-12-09T00:00:00Z",
+ "homepage": "https://christianpure.com/learn/original-bible-existence/",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0 International"
+  }
+ ],
+ "contributors": [
+  {
+   "title": "Christian Pure",
+   "role": "author",
+   "path": "https://christianpure.com/"
+  }
+ ],
+ "keywords": [
+  "New Testament manuscripts",
+  "papyrology",
+  "textual criticism",
+  "Codex Sinaiticus",
+  "P52",
+  "INTF"
+ ],
+ "sources": [
+  {
+   "title": "INTF New Testament Virtual Manuscript Room / Kurzgefasste Liste (CC BY)",
+   "path": "https://ntvmr.uni-muenster.de/"
+  },
+  {
+   "title": "Orsini & Clarysse (2012), Early New Testament Manuscripts and Their Dates",
+   "path": "https://lirias.kuleuven.be/retrieve/218526"
+  },
+  {
+   "title": "British Library Codex Sinaiticus record",
+   "path": "https://searcharchives.bl.uk/catalog/032-002169711"
+  },
+  {
+   "title": "Vatican Library Codex Vaticanus record",
+   "path": "https://digi.vatlib.it/view/MSS_Vat.gr.1209"
+  }
+ ],
+ "resources": [
+  {
+   "name": "books",
+   "path": "books.csv",
+   "profile": "tabular-data-resource",
+   "title": "The 27 New Testament books and earliest copies",
+   "description": "One row per book.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "header": true
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "order",
+      "type": "integer",
+      "description": "Canonical New Testament order, 1 to 27.",
+      "constraints": {
+       "required": true,
+       "unique": true,
+       "minimum": 1,
+       "maximum": 27
+      }
+     },
+     {
+      "name": "book",
+      "type": "string",
+      "description": "English book name.",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "book_group",
+      "type": "string",
+      "description": "Section: Gospels, Acts, Paul's letters, Other letters or Revelation.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "chapters",
+      "type": "integer",
+      "description": "Chapter count (KJV numbering).",
+      "constraints": {
+       "required": true,
+       "minimum": 1
+      }
+     },
+     {
+      "name": "total_verses",
+      "type": "integer",
+      "description": "Total verses (KJV numbering).",
+      "constraints": {
+       "required": true,
+       "minimum": 1
+      }
+     },
+     {
+      "name": "witnesses_before_ad300",
+      "type": "integer",
+      "description": "Count of INTF Liste witnesses dated with an early bound before AD 300.",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "oldest_ms",
+      "type": "string",
+      "description": "Gregory-Aland identifier of the earliest surviving copy shown (P52 alongside P90 noted for John).",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "oldest_doc_id",
+      "type": "string",
+      "description": "INTF NTVMR document ID.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "oldest_intf_date",
+      "type": "string",
+      "description": "INTF Liste date notation.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "oldest_early_year",
+      "type": "integer",
+      "description": "INTF early bound (AD).",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "oldest_late_year",
+      "type": "integer",
+      "description": "INTF late bound (AD).",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "oldest_verses_held",
+      "type": "integer",
+      "description": "Indexed verses of this book preserved in oldest_ms.",
+      "constraints": {
+       "required": true,
+       "minimum": 1
+      }
+     },
+     {
+      "name": "oldest_book_share",
+      "type": "number",
+      "description": "Share of the book preserved in oldest_ms (0 to 1).",
+      "constraints": {
+       "required": true,
+       "minimum": 0,
+       "maximum": 1
+      }
+     },
+     {
+      "name": "oldest_refs",
+      "type": "string",
+      "description": "Verse ranges preserved in oldest_ms.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "majority_ms",
+      "type": "string",
+      "description": "Earliest witness holding at least half of the book (same as oldest_ms where oldest_holds_majority is yes).",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "majority_doc_id",
+      "type": "string",
+      "description": "INTF NTVMR document ID for majority_ms.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "majority_intf_date",
+      "type": "string",
+      "description": "INTF Liste date notation for majority_ms.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "majority_early_year",
+      "type": "integer",
+      "description": "INTF early bound (AD) for majority_ms.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "majority_late_year",
+      "type": "integer",
+      "description": "INTF late bound (AD) for majority_ms.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "majority_verses_held",
+      "type": "integer",
+      "description": "Indexed verses of this book preserved in majority_ms.",
+      "constraints": {
+       "required": true,
+       "minimum": 1
+      }
+     },
+     {
+      "name": "majority_book_share",
+      "type": "number",
+      "description": "Share of the book preserved in majority_ms (0.5 to 1).",
+      "constraints": {
+       "required": true,
+       "minimum": 0.5,
+       "maximum": 1
+      }
+     },
+     {
+      "name": "majority_refs",
+      "type": "string",
+      "description": "Verse ranges preserved in majority_ms.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "oldest_holds_majority",
+      "type": "string",
+      "description": "\"yes\" if the oldest copy already preserves at least half the book; otherwise \"no\".",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "yes",
+        "no"
+       ]
+      }
+     }
+    ],
+    "primaryKey": "book",
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "manuscripts",
+   "path": "manuscripts.csv",
+   "profile": "tabular-data-resource",
+   "title": "The 19 earliest and majority witnesses",
+   "description": "Gregory-Aland identifiers, repositories, INTF datings and alternate scholarly dates.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "header": true
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "manuscript",
+      "type": "string",
+      "description": "Gregory-Aland number (e.g. P52, 01, 03).",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "aka",
+      "type": "string",
+      "description": "Common scholarly or collection name.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "material",
+      "type": "string",
+      "description": "Physical form and material.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "doc_id",
+      "type": "string",
+      "description": "INTF NTVMR document identifier.",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "intf_url",
+      "type": "string",
+      "description": "Direct INTF NTVMR workspace link.",
+      "constraints": {
+       "required": true
+      },
+      "format": "uri"
+     },
+     {
+      "name": "intf_date",
+      "type": "string",
+      "description": "INTF Liste date code.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "early_year",
+      "type": "integer",
+      "description": "INTF early bound (AD).",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "late_year",
+      "type": "integer",
+      "description": "INTF late bound (AD).",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "repositories",
+      "type": "string",
+      "description": "Holding institutions separated by \"; \".",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "cities",
+      "type": "string",
+      "description": "Cities where leaves are kept separated by \"; \".",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "shelf_marks",
+      "type": "string",
+      "description": "Catalog shelf marks separated by \"; \".",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "library_page",
+      "type": "string",
+      "description": "Library catalog or viewer page where published.",
+      "format": "uri"
+     },
+     {
+      "name": "alternate_dates",
+      "type": "string",
+      "description": "Published alternative scholarly datings separated by \"; \"."
+     },
+     {
+      "name": "alternate_date_urls",
+      "type": "string",
+      "description": "Reference URLs for alternate datings separated by \"; \"."
+     },
+     {
+      "name": "description",
+      "type": "string",
+      "description": "Plain-English summary of the manuscript.",
+      "constraints": {
+       "required": true
+      }
+     }
+    ],
+    "primaryKey": "manuscript",
+    "missingValues": [
+     ""
+    ]
+   }
+  }
+ ]
+}

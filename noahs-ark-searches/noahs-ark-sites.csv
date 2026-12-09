@@ -1,0 +1,12 @@
+id,name,kind,geometry_type,lat,lon,radius_km,note,coordinate_source
+ararat,Mount Ararat,peak,point,39.70194,44.29833,,"5,137 m",Wikidata (CC0)
+durupinar,Durupınar,site,point,39.44064,44.23481,,,Wikidata (CC0)
+etchmiadzin,Etchmiadzin,town,point,40.16186,44.291,,,Wikidata (CC0)
+nisibis,Nisibis,town,point,37.08333,41.21667,,today Nusaybin,Wikidata (CC0)
+agri,Ağrı,town,point,39.7225,43.05444,,,Wikidata (CC0)
+dogubayazit,Doğubayazıt,town,point,39.55,44.08333,,,Wikidata (CC0)
+little-ararat,Little Ararat,peak,point,39.64827,44.41373,,"3,925 m",Wikidata (CC0)
+armenia-josephus,“a certain mountain in Armenia”,approximate_region,circle_center,39.45,43.9,170,Drawn loosely. Josephus names no spot that can be put on a map.,Christian Pure approximate center
+ararat-foot,“the foot of the mountain”,approximate_region,circle_center,39.70194,44.29833,24,"Etchmiadzin’s telling says only that Jacob slept at the foot of Mount Ararat, so the ring circles the mountain’s base.",Christian Pure approximate center
+anomaly,western plateau,approximate_region,circle_center,39.71,44.272,3,"Porcher Taylor placed the shape at about 15,500 feet on the edge of the mountain’s western plateau; the ring marks that part of the mountain, not a measured spot.",Christian Pure approximate center
+ararat-high,high on the mountain,approximate_region,circle_center,39.70194,44.29833,8,"The searchers gave heights, not published positions, so the ring covers the upper mountain.",Christian Pure approximate center

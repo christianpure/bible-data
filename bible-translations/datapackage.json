@@ -3,8 +3,8 @@
  "name": "christianpure-bible-translations",
  "title": "English Bible translations: method, source texts and how much you may quote",
  "description": "28 English Bibles, the Geneva Bible of 1560 the oldest: when each came out and who made it, where it stands between word for word and paraphrase, the Hebrew and Greek texts it was translated from, the churches that use it, where it can be read free, and how much of it may be quoted without asking, with the holder's page and the day it was read. It is the data behind https://christianpure.com/bible-translation-chart/. CC BY 4.0.",
- "version": "1.5.0",
- "created": "2026-12-03T00:00:00Z",
+ "version": "1.6.0",
+ "created": "2026-12-09T00:00:00Z",
  "homepage": "https://christianpure.com/bible-translation-chart/",
  "licenses": [
   {

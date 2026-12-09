@@ -1,0 +1,230 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.9752,
+     28.5384
+    ]
+   },
+   "properties": {
+    "id": "musa",
+    "name": "Jebel Musa",
+    "other_names": "Mount Sinai; Jabal Musa; Gebel Musa; Jabal Mūsā; Mountain of Moses; Har Sinai; Mount Horeb (traditional)",
+    "region": "southern Sinai, Egypt",
+    "lat": 28.5384,
+    "lon": 33.9752,
+    "published_height_m": 2285,
+    "first_proposed_label": "by 384",
+    "first_proposed_year": 384,
+    "proposers": "Egeria (c. 381–384); Procopius of Caesarea, describing the works of Emperor Justinian (6th century (Justinian's reign, 527–565)); James K. Hoffmeier (2005)",
+    "coordinate_source": "Wikidata (CC0)",
+    "evidence_summary": "Local monks led her up the central peak of the group, which they called Sinai, to a small summit church and the cave of Moses, and showed her the valley below where Israel was said to have camped and the burning bush. It is the earliest datable eyewitness account of the site. Reports that monks lived on Mount Sina and that Justinian built them a church and a fortified monastery at its foot; the monastery is today's St Catherine's, founded 527 and built c. 530 at the northern foot of Jebel Musa. Argues that the wilderness stations and the 'eleven days' journey from Horeb to Kadesh (Deuteronomy 1:2) only make sense if Horeb lies in the southern Sinai Peninsula.",
+    "objections_summary": "The identification rests on Christian monastic tradition; Lepsius (1845) judged that tradition worthless as evidence and thought it was fixed only from Justinian's time. No remains from the period of the Exodus have been found in the Sinai Peninsula. Emmanuel Anati found no traces of worship around St Catherine's earlier than the Byzantine period. It seems far from Midian, where Moses kept Jethro's flocks, and far from Kadesh-barnea for an eleven-day journey (Deuteronomy 1:2). Egypt garrisoned the southern Sinai mines in this period, so some think Moses would not have led Israel there."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.651667,
+     28.646389
+    ]
+   },
+   "properties": {
+    "id": "serbal",
+    "name": "Jebel Serbal",
+    "other_names": "Mount Serbal; Gebel Serbal; Jabal Sirbāl",
+    "region": "southern Sinai, Egypt (above the Feiran oasis)",
+    "lat": 28.646389,
+    "lon": 33.651667,
+    "published_height_m": 2070,
+    "first_proposed_label": "6th c.",
+    "first_proposed_year": 500,
+    "proposers": "Eusebius of Caesarea, with additions by Jerome in his Latin version (early 4th century (Jerome's Latin version later in the 4th century)); Cosmas, an Egyptian writer of the 6th century (6th century); Richard Lepsius (1845 letters; English edition 1853)",
+    "coordinate_source": "Wikidata (CC0)",
+    "evidence_summary": "Places Horeb, the mountain of God, beside Mount Sinai 'beyond Arabia in the desert'; Jerome adds that it lies where the mountain meets the desert of the Saracens called Faran (Pharan). Pharan/Feiran lies at the foot of Serbal, which is why later writers read this as pointing to Serbal rather than Jebel Musa. Ritter noted that in the same century two traditions existed side by side: Cosmas placed Sinai at Serbal while Procopius placed it at Jebel Musa. Argued from water and food: the oasis of Wadi Feiran at Serbal's foot was the natural centre for a large people, Rephidim lay in Wadi Feiran, and the early bishopric of Pharan at Serbal's foot predates Justinian's monastery.",
+    "objections_summary": "Robinson's Bedouin guides told him there is no open plain near Serbal comparable to er-Rahah; he concluded it was not the biblical Sinai. Serbal is much lower than Mount Catherine, which matters if one follows Josephus, who called Sinai the highest mountain of the region. The ancient inscriptions and ruined convent at Serbal may reflect the nearby bishopric of Faran rather than a Sinai tradition."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.961111,
+     29.671667
+    ]
+   },
+   "properties": {
+    "id": "bishr",
+    "name": "Jebel Sin Bishar",
+    "other_names": "Gabal Sin Bishar; Mount Sin Bishar; Jabal Sinn Bishr; Gebel Sinn Bishr",
+    "region": "west-central Sinai, Egypt (above Wadi Sudr)",
+    "lat": 29.671667,
+    "lon": 32.961111,
+    "published_height_m": 618,
+    "first_proposed_label": "1983",
+    "first_proposed_year": 1983,
+    "proposers": "Menashe Har-El (1983 (English edition)); Gordon Franz (2001)",
+    "coordinate_source": "Wikidata (CC0)",
+    "evidence_summary": "Argues from the route and travel times: a crossing near the Bitter Lakes, the stations of Numbers 33, good pasture and water in the Sudr valley, a three-day journey into the wilderness (Exodus 5:3), and the name 'Sin' preserved in Sin Bishar. Follows Har-El: a camp by the sea at the mouth of Wadi Sudr (Numbers 33:10–11), and Amalekites near Kadesh-barnea with reason to attack at Rephidim.",
+    "objections_summary": "It seems far from Midian, where Moses kept Jethro's flock (Exodus 3:1). It is only about 30 miles from Har-El's crossing point, yet Exodus implies about a month's travel. It is a low hill (about 618 m), while Josephus called Sinai the highest mountain of the area."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.029167,
+     30.655833
+    ]
+   },
+   "properties": {
+    "id": "helal",
+    "name": "Jebel Helal",
+    "other_names": "Gebel Hellal; Gebel Halal; Jabal al Ḩalāl; Jebel el-Helal; Mount Helal",
+    "region": "northern Sinai, Egypt (about 30 miles south of El Arish)",
+    "lat": 30.655833,
+    "lon": 34.029167,
+    "published_height_m": 910,
+    "first_proposed_label": "1932",
+    "first_proposed_year": 1932,
+    "proposers": "C. S. Jarvis (1932 edition (Houghton Mifflin))",
+    "coordinate_source": "GeoNames (CC BY 4.0)",
+    "evidence_summary": "Argued that only the north (the El Arish–Rafa–Kosseima triangle) could feed the Israelites and their herds, that Egyptian garrisons held the south, that several northern place-names echo Numbers 33, and that the name 'Hellal' ('lawful') hints at the law-giving.",
+    "objections_summary": "Hoffmeier holds that the 'eleven days' from Horeb to Kadesh only works for a southern-Sinai Horeb, which tells against a mountain this close to Kadesh. Jarvis's own caution: in his road guide he says only that it may or may not be the mountain."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.633411,
+     29.669217
+    ]
+   },
+   "properties": {
+    "id": "tarif",
+    "name": "Hashem el-Tarif",
+    "other_names": "Hashem El Tarif; Jebel Hashem el Tarif; Gebel Khashm et-Tarif",
+    "region": "north-eastern Sinai, Egypt (about 30 km west of Eilat)",
+    "lat": 29.669217,
+    "lon": 34.633411,
+    "published_height_m": 874,
+    "first_proposed_label": "2006",
+    "first_proposed_year": 2006,
+    "proposers": "Simcha Jacobovici, with producer James Cameron (2006); Bryant G. Wood (2008)",
+    "coordinate_source": "Wikidata (CC0)",
+    "evidence_summary": "Points to a cleft over a natural amphitheatre, a large plain with ancient fire pits and graves, signs of an old spring near the top, and many small shrines around the mountain. Requires Sinai to sit at the east end of the trans-Sinai road, near Midian, about two months from Rameses and eleven days from Kadesh, and in Edomite territory (Deuteronomy 33:2; Judges 5:4; Habakkuk 3:3); notes 33 rectangular structures around the mountain.",
+    "objections_summary": "No historical record or local tradition links this mountain to Sinai. Hoffmeier's distance argument for a southern Horeb applies to every northern candidate."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.75,
+     30.283333
+    ]
+   },
+   "properties": {
+    "id": "karkom",
+    "name": "Har Karkom",
+    "other_names": "Mount Karkom; Jebel Ideid; Jebel 'Ideid; Har Geshur",
+    "region": "Negev, Israel",
+    "lat": 30.283333,
+    "lon": 34.75,
+    "published_height_m": 847,
+    "first_proposed_label": "1983",
+    "first_proposed_year": 1983,
+    "proposers": "Emmanuel Anati (from 1983 (twelve-pillar find); The Mountain of God 1986; later books to 2013)",
+    "coordinate_source": "GeoNames (CC BY 4.0)",
+    "evidence_summary": "Decades of survey found over 1,200 sites, about 40,000 rock engravings and many cult sites, including twelve standing stones before a platform (compare Exodus 24:4). He re-dates the Exodus to the late third millennium BC, when the mountain was a busy place of worship.",
+    "objections_summary": "Chronology: the main cult activity is Early Bronze Age, centuries before any usual date for the Exodus. Anati himself notes there is nothing at the site from the 13th century BC. Similar Early Bronze Age cult installations occur widely in the Negev and Sinai, so the finds are not unique. Israel Finkelstein criticised Anati's method of matching finds to the Bible."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.4475,
+     30.321944
+    ]
+   },
+   "properties": {
+    "id": "madhbah",
+    "name": "Jebel al-Madhbah",
+    "other_names": "Jabal al-Madhbah; Mountain of the Altar; High Place of Sacrifice; Zibb 'Atuf",
+    "region": "Edom / Mount Seir (Petra), Jordan",
+    "lat": 30.321944,
+    "lon": 35.4475,
+    "published_height_m": null,
+    "first_proposed_label": "1927",
+    "first_proposed_year": 1927,
+    "proposers": "Ditlef Nielsen (1927)",
+    "coordinate_source": "Wikidata (CC0)",
+    "evidence_summary": "Argued from local names (Wadi Musa, 'valley of Moses'; Ain Musa, 'spring of Moses') and the mountain's sacred altars, and from poems that bring God 'from Seir' (Deuteronomy 33:2; Judges 5:4–5).",
+    "objections_summary": "The ancient summit was cut away in Nabataean times, so most earlier remains that could test the idea are gone."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.305833,
+     28.654167
+    ]
+   },
+   "properties": {
+    "id": "lawz",
+    "name": "Jebel al-Lawz",
+    "other_names": "Jebel al-Lawz; Jebel el-Lawz; Gebel el-Lawz; Mountain of Almonds; Jabal Maqla (the 'burnt' peak about 7 km south)",
+    "region": "Hejaz/Midian (Tabuk region), Saudi Arabia",
+    "lat": 28.654167,
+    "lon": 35.305833,
+    "published_height_m": 2580,
+    "first_proposed_label": "1984",
+    "first_proposed_year": 1984,
+    "proposers": "Ron Wyatt (1984); Bob Cornuke and Larry Williams (1988 expedition; book 2000); Lennart Möller (2002; revised 2008); Ryan Mauro with the Doubting Thomas Research Foundation (December 2018 (film); further trips reported 2019); Joel Richardson (2010s–2020s); Allen Kerkeslager (1998 and 2000)",
+    "coordinate_source": "GeoNames (CC BY 4.0)",
+    "evidence_summary": "Entered Saudi Arabia from Jordan with his sons in 1984 and claimed to have found Mount Sinai and the altar of the golden calf; he was jailed for 78 days. Argue from Galatians 4:25 ('Mount Sinai in Arabia') and Moses' years in Midian, and point to a blackened summit, an altar with bull petroglyphs, a V-shaped altar with pillar fragments, boundary cairns and a split rock as matches for Exodus. Builds on Ron Wyatt's material: a crossing of the Gulf of Aqaba at Nuweiba and a route into Midian ending at Jabal al-Lawz. Argues that a set of features at and near the mountain (golden-calf altar, split rock, Moses' altar, a Red Sea crossing at Nuweiba) fit together only here; reports name Jabal Maqla as the specific peak. Points to Philo and Josephus calling Sinai the highest mountain of its district, and to sites around Jabal al-Lawz he reads as Moses' altar, twelve pillars, the golden-calf altar and the split rock. Argues that ancient Jewish writers such as Philo and Demetrius placed Sinai in north-west Arabia, while warning that the archaeological evidence at the mountain is too thin to settle the question.",
+    "objections_summary": "The bull petroglyphs and tumuli are common across north-west Arabia, and the columns near the 'altar' look Nabataean, i.e. more than a thousand years after the Exodus. Franz reports that the Saudi survey dated the pottery at the 'altar of Moses and the 12 pillars' as Nabataean only, and that the 'Cave of Moses' at al-Bad' is a 1st-century AD Nabataean tomb. Cattle petroglyphs are not unique to the 'golden calf altar': Franz was told of about fifty such rock-art sites in the area. Hoffmeier rejected the identification and listed what he saw as basic errors in Cornuke's case. In Paul's day 'Arabia' could include the Sinai Peninsula, so Galatians 4:25 does not by itself point to modern Saudi Arabia. It is a long way from Kadesh-barnea for an 'eleven days' journey' (Deuteronomy 1:2)."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.24024,
+     27.25404
+    ]
+   },
+   "properties": {
+    "id": "badr",
+    "name": "Hala-’l Badr",
+    "other_names": "Hallat al-Badr; Hala-'l Bedr; Mount Bedr; Mount Badr; al-Bedr",
+    "region": "Hejaz/Midian (al-Jaww basin, Tabuk region), Saudi Arabia",
+    "lat": 27.25404,
+    "lon": 37.24024,
+    "published_height_m": 1570,
+    "first_proposed_label": "2003",
+    "first_proposed_year": 2003,
+    "proposers": "Colin Humphreys (2003); Alois Musil (early 20th century); J. Koenig (20th century (date not given in saved sources))",
+    "coordinate_source": "Wikidata (CC0)",
+    "evidence_summary": "Reads Exodus 19:18 and the pillar of cloud and fire as an erupting volcano, places Midian in north-west Arabia, has Israel cross at the head of the Gulf of Aqaba, and argues the Numbers 33 stations lead to this volcano. Wikipedia names Musil with Humphreys as arguing the Numbers 33 itinerary leads to Hala-'l Badr. Musil's 1926 book records Bedouin legends of the 'holy volcano of al-Bedr', but its own route chapter places Horeb elsewhere (see notes). Named by Wikipedia among advocates of the volcano identification; no work of his was found or checked.",
+    "objections_summary": "Many read the fire, smoke and quaking as a storm or as a theophany, not a literal eruption. The volcano's eruption history is unknown, so an eruption in the Exodus period cannot be shown. It is far from Kadesh-barnea; supporters (e.g. Duane Garrett) answer that Deuteronomy 1:2 gives a minimum travel time, not Israel's actual journey. A reviewer found some conclusions in Humphreys' book reached faster than the evidence allows."
+   }
+  }
+ ]
+}

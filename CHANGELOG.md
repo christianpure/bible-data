@@ -1,5 +1,19 @@
 # Changes
 
+## 1.6.0, 9 December 2026
+
+Seven new folders, all CC BY 4.0, expanding the release to 21 datasets across Christian Pure's tools and interactive reference pieces:
+
+- `today-in-the-church`: 10,585 daily answers across 29 Catholic national calendars, Orthodox calendars and Anglican and Protestant churches for 2027 (attendance obligations, fasting rules, liturgical colours and 66 official rule sources). It is the data behind [Today in the Church](https://christianpure.com/today-in-the-church/).
+- `noahs-ark-searches`: 52 historical reports and expeditions seeking Noah's ark from Genesis 8:4 through 2026–2027, plus 11 mapped peaks, towns and approximate search regions in CSV and GeoJSON. It is the data behind [Searches for Noah's Ark: A Sourced Table](https://christianpure.com/noahs-ark-searches-table/).
+- `biblical-baby-names`: 142 baby names with meanings, linguistic origins, biblical status, sex/testament/theme facets for 122 filtered names, paired Berean Standard Bible verses and etymological sources. It is the data behind [Biblical Baby Names](https://christianpure.com/biblical-baby-names/).
+- `persecution-statistics`: seven global religious-persecution benchmarks compared side by side with exact dates and definitions, five Nigeria headline counts, and EUAA/HRW conflict-zone and Sharia-law classifications across Nigeria's 36 states and Federal Capital Territory (in CSV and GeoJSON; proprietary state casualty tables and personal detainee records omitted). It is the data behind [Muslim Persecution of Christians: Facts & Figures](https://christianpure.com/learn/muslim-persecution-christians-facts-figures/) and [Christian Persecution in Nigeria](https://christianpure.com/learn/christian-persecution-in-nigeria-1200-churches-destroyed-annually-hundreds-killed/).
+- `oldest-new-testament-copies`: all 27 New Testament books paired with their oldest surviving Greek witness, earliest witness holding half the book, and pre-AD 300 witness counts, plus 19 manuscript catalog profiles compiled from the INTF NTVMR Liste (no manuscript images included). It is the data behind [Does the Original Bible Still Exist?](https://christianpure.com/learn/original-bible-existence/).
+- `how-the-apostles-died`: 13 apostles and apostolic figures with Scripture, early church and late legendary evidence tiers, death and earliest-source date bounds, and 12 mapped traditional sites with distances from Jerusalem. It is the data behind [How Did the 12 Apostles Die?](https://christianpure.com/learn/disciples-fates-jesus-apostles-deaths/).
+- `mount-sinai-candidates`: nine mountains proposed as biblical Mount Sinai with Wikidata/GeoNames coordinates, published heights, proposers from the 4th century to the 21st, and summaries of arguments and objections. It is the data behind [Where Is Mount Sinai?](https://christianpure.com/learn/where-is-mount-sinai/).
+
+The other fourteen folders match the live site with updated version metadata.
+
 ## 1.5.0, 3 December 2026
 
 Five new folders, all CC BY 4.0. Each is a table the site already offered as a download from its own page:

@@ -1,0 +1,221 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.235,
+     31.778
+    ]
+   },
+   "properties": {
+    "id": "jerusalem",
+    "name": "Jerusalem",
+    "lat": 31.778,
+    "lon": 35.235,
+    "km_from_jerusalem": 0,
+    "apostles": "Judas Iscariot; James, son of Zebedee; James, son of Alphaeus; Matthias"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.42,
+     31.12
+    ]
+   },
+   "properties": {
+    "id": "ostrakine",
+    "name": "Ostrakine",
+    "lat": 31.12,
+    "lon": 33.42,
+    "km_from_jerusalem": 187,
+    "apostles": "James, son of Alphaeus"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     41.6,
+     42.6
+    ]
+   },
+   "properties": {
+    "id": "colchis",
+    "name": "Colchis",
+    "lat": 42.6,
+    "lon": 41.6,
+    "km_from_jerusalem": 1328,
+    "apostles": "Matthias"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.126,
+     37.925
+    ]
+   },
+   "properties": {
+    "id": "hierapolis",
+    "name": "Hierapolis",
+    "lat": 37.925,
+    "lon": 29.126,
+    "km_from_jerusalem": 882,
+    "apostles": "Philip"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.34,
+     37.94
+    ]
+   },
+   "properties": {
+    "id": "ephesus",
+    "name": "Ephesus",
+    "lat": 37.94,
+    "lon": 27.34,
+    "km_from_jerusalem": 993,
+    "apostles": "John"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.6,
+     39.9
+    ]
+   },
+   "properties": {
+    "id": "armenia",
+    "name": "Greater Armenia",
+    "lat": 39.9,
+    "lon": 44.6,
+    "km_from_jerusalem": 1235,
+    "apostles": "Bartholomew"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.735,
+     38.246
+    ]
+   },
+   "properties": {
+    "id": "patras",
+    "name": "Patras",
+    "lat": 38.246,
+    "lon": 21.735,
+    "km_from_jerusalem": 1422,
+    "apostles": "Andrew"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.7,
+     32.6
+    ]
+   },
+   "properties": {
+    "id": "persia",
+    "name": "Persia",
+    "lat": 32.6,
+    "lon": 52.7,
+    "km_from_jerusalem": 1644,
+    "apostles": "Simon the Zealot and Jude"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     38.72,
+     14.13
+    ]
+   },
+   "properties": {
+    "id": "ethiopia",
+    "name": "Ethiopia",
+    "lat": 14.13,
+    "lon": 38.72,
+    "km_from_jerusalem": 1994,
+    "apostles": "Matthew"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.0,
+     36.2
+    ]
+   },
+   "properties": {
+    "id": "parthia",
+    "name": "Parthia",
+    "lat": 36.2,
+    "lon": 56.0,
+    "km_from_jerusalem": 1972,
+    "apostles": "Matthew"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.48,
+     41.9
+    ]
+   },
+   "properties": {
+    "id": "rome",
+    "name": "Rome",
+    "lat": 41.9,
+    "lon": 12.48,
+    "km_from_jerusalem": 2306,
+    "apostles": "Peter; Paul"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.268,
+     13.033
+    ]
+   },
+   "properties": {
+    "id": "mylapore",
+    "name": "Mylapore",
+    "lat": 13.033,
+    "lon": 80.268,
+    "km_from_jerusalem": 5031,
+    "apostles": "Thomas"
+   }
+  }
+ ]
+}

@@ -11,7 +11,7 @@
 
 # Bible data from Christian Pure
 
-This repository holds fourteen sets of data that [Christian Pure](https://christianpure.com/) built for its free Bible and church tools, released so that anyone can use them: app builders, teachers, researchers and anyone who simply likes a good table. Each set is a folder of plain files (spreadsheets you can open in Excel or Google Sheets, JSON and, for the maps, GeoJSON) with a README that says what is in it, how it was made, where it falls short and how to cite it.
+This repository holds twenty-one sets of data that [Christian Pure](https://christianpure.com/) built for its free Bible and church tools, released so that anyone can use them: app builders, teachers, researchers and anyone who simply likes a good table. Each set is a folder of plain files (spreadsheets you can open in Excel or Google Sheets, JSON and, for the maps, GeoJSON) with a README that says what is in it, how it was made, where it falls short and how to cite it.
 
 | Folder | What it holds | Size | License | It powers |
 | --- | --- | --- | --- | --- |
@@ -24,6 +24,13 @@ This repository holds fourteen sets of data that [Christian Pure](https://christ
 | [`bible-authors`](bible-authors/) | Who wrote each of the 73 books and when, by tradition and by scholars, side by side, with why they differ and the sources for both. | 73 books | CC BY 4.0 | [Who Wrote the Bible, and When?](https://christianpure.com/learn/bible-authors/) |
 | [`bible-translations`](bible-translations/) | 28 English Bibles: who made each and when, where it stands between word for word and paraphrase, the texts it was translated from, and how much of it you may quote without asking, with the holder's own page. | 28 Bibles | CC BY 4.0 | [Which Bible?](https://christianpure.com/bible-translation-chart/) |
 | [`bible-sayings`](bible-sayings/) | 100 sayings people take to be from the Bible: whether each is, the verses that have it or come closest, and where the wording comes from. | 100 sayings | CC BY 4.0 | [Is That in the Bible?](https://christianpure.com/is-that-in-the-bible/) |
+| [`today-in-the-church`](today-in-the-church/) | 29 Catholic, Orthodox, Anglican and Protestant calendars across every day of 2027: obligations, fasting, liturgical colours and 66 source documents. | 10,585 rows | CC BY 4.0 | [Today in the Church](https://christianpure.com/today-in-the-church/) |
+| [`noahs-ark-searches`](noahs-ark-searches/) | 52 historical reports and expeditions seeking Noah's ark from Genesis 8:4 through 2026–2027, plus 11 mapped peaks and regions. | 52 reports, 11 sites | CC BY 4.0 | [Searches for Noah's Ark](https://christianpure.com/noahs-ark-searches-table/) |
+| [`biblical-baby-names`](biblical-baby-names/) | 142 baby names with meanings, origins, biblical status, sex/testament/theme facets and paired Berean Standard Bible verses. | 142 names | CC BY 4.0 | [Biblical Baby Names](https://christianpure.com/biblical-baby-names/) |
+| [`persecution-statistics`](persecution-statistics/) | Seven global benchmarks compared with definitions, five Nigeria death counts and EUAA/HRW state conflict zones across 37 states/FCT. | 12 counts, 37 states | CC BY 4.0 | [Persecution Facts & Figures](https://christianpure.com/learn/muslim-persecution-christians-facts-figures/) |
+| [`oldest-new-testament-copies`](oldest-new-testament-copies/) | All 27 New Testament books with their oldest surviving copy, earliest majority witness and 19 INTF witness profiles. | 27 books, 19 witnesses | CC BY 4.0 | [Oldest Copies of the New Testament](https://christianpure.com/learn/original-bible-existence/) |
+| [`how-the-apostles-died`](how-the-apostles-died/) | What Scripture, early writers and later traditions report about the apostles' deaths, with 12 mapped sites from Jerusalem outward. | 13 entries, 12 places | CC BY 4.0 | [How Did the 12 Apostles Die?](https://christianpure.com/learn/disciples-fates-jesus-apostles-deaths/) |
+| [`mount-sinai-candidates`](mount-sinai-candidates/) | Nine peaks proposed as biblical Mount Sinai with coordinates, heights, proposers and summaries of evidence and objections. | 9 peaks | CC BY 4.0 | [Where Is Mount Sinai?](https://christianpure.com/learn/where-is-mount-sinai/) |
 | [`public-domain-hymns`](public-domain-hymns/) | 20 hymns and carols first published from 1928 to 1931, with the day each becomes free to print in the United States, who wrote it, and what stays protected. Titles and first lines only. | 20 hymns | CC BY 4.0 | [Hymns Newly Free to Print](https://christianpure.com/public-domain-hymns/) |
 | [`bible-natural-events`](bible-natural-events/) | 25 earthquakes, eclipses, famines and droughts from the Bible and the early church, each set against earthquake catalogues, eclipse calculations, climate records and ancient historians and given one of four grades, with its sources. Events with no match stay in. | 25 events, 218 sources | CC BY-SA 4.0 | [Earthquakes, eclipses and famines in the Bible](https://christianpure.com/bible-earthquakes-eclipses-famines/) |
 | [`jerusalem-sky`](jerusalem-sky/) | The sky over Jerusalem from the sun's and moon's positions: when each Hebrew month most likely began, by crescent sighting, and the date and weekday of Passover in every year from 1000 BC to AD 135; every eclipse seen from Jerusalem, Samaria or Nineveh from 1999 BC to AD 500; and the sky on named nights, such as the Star of Bethlehem candidates and 3 April AD 33. Every row carries its margin of doubt. | 14,038 months, 1,135 years, 21,137 eclipse rows | CC0 (no conditions) | [When did Jesus die?](https://christianpure.com/the-day-jesus-died/) |
@@ -55,13 +62,13 @@ easter = pd.read_csv("easter-dates/easter-dates.csv", parse_dates=["western_east
 
 [`CITATION.cff`](CITATION.cff) gives the citation in a form GitHub and reference managers read; GitHub shows it under "Cite this repository". In short:
 
-> Christian Pure. *Bible Data from Christian Pure*. Version 1.5.0, 3 December 2026. https://doi.org/10.5281/zenodo.24396556.
+> Christian Pure. *Bible Data from Christian Pure*. Version 1.6.0, 9 December 2026. https://doi.org/10.5281/zenodo.24396556.
 
 The DOI always points to the latest version on [Zenodo](https://doi.org/10.5281/zenodo.24396556), which keeps a permanent copy of every release; each version also has its own DOI there.
 
 ## Versions and corrections
 
-This is version 1.5.0, released on 3 December 2026, and it matches what our tools and pages showed that day. [`CHANGELOG.md`](CHANGELOG.md) says what changed in each version. When the tools change, a new version will follow, and older versions stay available in the repository's history.
+This is version 1.6.0, released on 9 December 2026, and it matches what our tools and pages showed that day. [`CHANGELOG.md`](CHANGELOG.md) says what changed in each version. When the tools change, a new version will follow, and older versions stay available in the repository's history.
 
 If you find a mistake, please [open an issue](https://github.com/christianpure/bible-data/issues). We fix the tools and the data together, and corrections to our pages are logged on [our editorial standards page](https://christianpure.com/editorial-standards/).
 

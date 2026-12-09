@@ -1,0 +1,226 @@
+{
+ "profile": "data-package",
+ "name": "today-in-the-church",
+ "title": "Today in the Church 2027: daily obligations, fasting and liturgical colours",
+ "description": "Every day of 2027 across 29 Catholic national calendars, Orthodox calendars (new and old), Anglican and Protestant churches (10,585 rows): the day name, worship obligation, fasting or abstinence rule, liturgical colours and 66 official church sources. It is the data behind https://christianpure.com/today-in-the-church/.",
+ "version": "1.6.0",
+ "created": "2026-12-09T00:00:00Z",
+ "homepage": "https://christianpure.com/today-in-the-church/",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0 International"
+  }
+ ],
+ "contributors": [
+  {
+   "title": "Christian Pure",
+   "role": "author",
+   "path": "https://christianpure.com/"
+  }
+ ],
+ "keywords": [
+  "liturgical calendar",
+  "church year",
+  "holy days of obligation",
+  "fasting",
+  "Catholic",
+  "Orthodox",
+  "Protestant"
+ ],
+ "sources": [
+  {
+   "title": "Code of Canon Law, Holy See (canons 1244-1253)",
+   "path": "https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann1244-1253_en.html"
+  },
+  {
+   "title": "USCCB Complementary Norms (canon 1246)",
+   "path": "https://www.usccb.org/committees/canonical-affairs-church-governance/complementary-norms"
+  },
+  {
+   "title": "romcal liturgical calendar library (MIT License)",
+   "path": "https://github.com/romcal/romcal"
+  },
+  {
+   "title": "Greek Orthodox Archdiocese of America, Fasting Guidelines",
+   "path": "https://www.goarch.org/chapel/fasting"
+  },
+  {
+   "title": "Church of England, Common Worship Calendar",
+   "path": "https://www.churchofengland.org/prayer-and-worship/worship-texts-and-resources/common-worship/churchs-year/calendar"
+  }
+ ],
+ "resources": [
+  {
+   "name": "today-in-the-church-2027",
+   "path": "today-in-the-church-2027.csv",
+   "profile": "tabular-data-resource",
+   "title": "2027 church calendars (daily rules)",
+   "description": "29 church calendars multiplied by 365 days in 2027.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "header": true
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "date",
+      "type": "date",
+      "description": "Calendar date in 2027, ISO YYYY-MM-DD.",
+      "constraints": {
+       "required": true
+      },
+      "format": "%Y-%m-%d"
+     },
+     {
+      "name": "church",
+      "type": "string",
+      "description": "Name of the church or Catholic national calendar in English.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "day",
+      "type": "string",
+      "description": "Liturgical day or feast observed on that date.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "attend",
+      "type": "string",
+      "description": "Mass or worship obligation label. Empty when attendance is not required."
+     },
+     {
+      "name": "attend_reason",
+      "type": "string",
+      "description": "Short Christian Pure summary explaining the attendance rule for that day.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "attend_source",
+      "type": "string",
+      "description": "Citation title for the attendance rule.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "attend_source_url",
+      "type": "string",
+      "description": "Address of the cited church document for attendance.",
+      "constraints": {
+       "required": true
+      },
+      "format": "uri"
+     },
+     {
+      "name": "fast",
+      "type": "string",
+      "description": "Fasting or abstinence label. Empty when no fast or abstinence rule applies."
+     },
+     {
+      "name": "fast_reason",
+      "type": "string",
+      "description": "Short Christian Pure summary explaining the fasting or abstinence rule for that day.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "fast_source",
+      "type": "string",
+      "description": "Citation title for the fasting rule.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "fast_source_url",
+      "type": "string",
+      "description": "Address of the cited church document for fasting.",
+      "constraints": {
+       "required": true
+      },
+      "format": "uri"
+     },
+     {
+      "name": "colour",
+      "type": "string",
+      "description": "Liturgical colour or colours in English.",
+      "constraints": {
+       "required": true
+      }
+     }
+    ],
+    "primaryKey": [
+     "date",
+     "church"
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "today-in-the-church-sources",
+   "path": "today-in-the-church-sources.csv",
+   "profile": "tabular-data-resource",
+   "title": "Official church rule sources",
+   "description": "The 66 canonical, episcopal and denominational documents behind the daily answers.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "header": true
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "key",
+      "type": "string",
+      "description": "Short source identifier cited by the rules engine.",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "title",
+      "type": "string",
+      "description": "Title of the church document or official calendar.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "url",
+      "type": "string",
+      "description": "Address of that source document.",
+      "constraints": {
+       "required": true
+      },
+      "format": "uri"
+     }
+    ],
+    "primaryKey": "key",
+    "missingValues": [
+     ""
+    ]
+   }
+  }
+ ]
+}

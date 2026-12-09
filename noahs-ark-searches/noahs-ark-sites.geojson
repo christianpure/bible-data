@@ -1,0 +1,236 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.29833,
+     39.70194
+    ]
+   },
+   "properties": {
+    "id": "ararat",
+    "name": "Mount Ararat",
+    "kind": "peak",
+    "geometry_type": "point",
+    "lat": 39.70194,
+    "lon": 44.29833,
+    "radius_km": null,
+    "note": "5,137 m",
+    "coordinate_source": "Wikidata (CC0)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.23481,
+     39.44064
+    ]
+   },
+   "properties": {
+    "id": "durupinar",
+    "name": "Durupınar",
+    "kind": "site",
+    "geometry_type": "point",
+    "lat": 39.44064,
+    "lon": 44.23481,
+    "radius_km": null,
+    "note": null,
+    "coordinate_source": "Wikidata (CC0)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.291,
+     40.16186
+    ]
+   },
+   "properties": {
+    "id": "etchmiadzin",
+    "name": "Etchmiadzin",
+    "kind": "town",
+    "geometry_type": "point",
+    "lat": 40.16186,
+    "lon": 44.291,
+    "radius_km": null,
+    "note": null,
+    "coordinate_source": "Wikidata (CC0)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     41.21667,
+     37.08333
+    ]
+   },
+   "properties": {
+    "id": "nisibis",
+    "name": "Nisibis",
+    "kind": "town",
+    "geometry_type": "point",
+    "lat": 37.08333,
+    "lon": 41.21667,
+    "radius_km": null,
+    "note": "today Nusaybin",
+    "coordinate_source": "Wikidata (CC0)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     43.05444,
+     39.7225
+    ]
+   },
+   "properties": {
+    "id": "agri",
+    "name": "Ağrı",
+    "kind": "town",
+    "geometry_type": "point",
+    "lat": 39.7225,
+    "lon": 43.05444,
+    "radius_km": null,
+    "note": null,
+    "coordinate_source": "Wikidata (CC0)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.08333,
+     39.55
+    ]
+   },
+   "properties": {
+    "id": "dogubayazit",
+    "name": "Doğubayazıt",
+    "kind": "town",
+    "geometry_type": "point",
+    "lat": 39.55,
+    "lon": 44.08333,
+    "radius_km": null,
+    "note": null,
+    "coordinate_source": "Wikidata (CC0)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.41373,
+     39.64827
+    ]
+   },
+   "properties": {
+    "id": "little-ararat",
+    "name": "Little Ararat",
+    "kind": "peak",
+    "geometry_type": "point",
+    "lat": 39.64827,
+    "lon": 44.41373,
+    "radius_km": null,
+    "note": "3,925 m",
+    "coordinate_source": "Wikidata (CC0)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     43.9,
+     39.45
+    ]
+   },
+   "properties": {
+    "id": "armenia-josephus",
+    "name": "“a certain mountain in Armenia”",
+    "kind": "approximate_region",
+    "geometry_type": "circle_center",
+    "lat": 39.45,
+    "lon": 43.9,
+    "radius_km": 170,
+    "note": "Drawn loosely. Josephus names no spot that can be put on a map.",
+    "coordinate_source": "Christian Pure approximate center"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.29833,
+     39.70194
+    ]
+   },
+   "properties": {
+    "id": "ararat-foot",
+    "name": "“the foot of the mountain”",
+    "kind": "approximate_region",
+    "geometry_type": "circle_center",
+    "lat": 39.70194,
+    "lon": 44.29833,
+    "radius_km": 24,
+    "note": "Etchmiadzin’s telling says only that Jacob slept at the foot of Mount Ararat, so the ring circles the mountain’s base.",
+    "coordinate_source": "Christian Pure approximate center"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.272,
+     39.71
+    ]
+   },
+   "properties": {
+    "id": "anomaly",
+    "name": "western plateau",
+    "kind": "approximate_region",
+    "geometry_type": "circle_center",
+    "lat": 39.71,
+    "lon": 44.272,
+    "radius_km": 3,
+    "note": "Porcher Taylor placed the shape at about 15,500 feet on the edge of the mountain’s western plateau; the ring marks that part of the mountain, not a measured spot.",
+    "coordinate_source": "Christian Pure approximate center"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.29833,
+     39.70194
+    ]
+   },
+   "properties": {
+    "id": "ararat-high",
+    "name": "high on the mountain",
+    "kind": "approximate_region",
+    "geometry_type": "circle_center",
+    "lat": 39.70194,
+    "lon": 44.29833,
+    "radius_km": 8,
+    "note": "The searchers gave heights, not published positions, so the ring covers the upper mountain.",
+    "coordinate_source": "Christian Pure approximate center"
+   }
+  }
+ ]
+}

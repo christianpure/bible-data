@@ -1,0 +1,209 @@
+{
+ "profile": "data-package",
+ "name": "biblical-baby-names",
+ "title": "Biblical baby names: meanings, origins and paired verses",
+ "description": "142 baby names with meanings, linguistic origins, biblical status (direct, related form or thematic verse), paired Berean Standard Bible verses and sex/testament/theme facets for 122 filtered names. It is the data behind https://christianpure.com/biblical-baby-names/.",
+ "version": "1.6.0",
+ "created": "2026-12-09T00:00:00Z",
+ "homepage": "https://christianpure.com/biblical-baby-names/",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0 International"
+  }
+ ],
+ "contributors": [
+  {
+   "title": "Christian Pure",
+   "role": "author",
+   "path": "https://christianpure.com/"
+  }
+ ],
+ "keywords": [
+  "baby names",
+  "biblical names",
+  "etymology",
+  "Berean Standard Bible",
+  "naming"
+ ],
+ "sources": [
+  {
+   "title": "Berean Standard Bible (public domain)",
+   "path": "https://berean.bible/"
+  },
+  {
+   "title": "Behind the Name (etymological references)",
+   "path": "https://www.behindthename.com/"
+  },
+  {
+   "title": "Bible Hub Strong's Concordance",
+   "path": "https://biblehub.com/"
+  }
+ ],
+ "resources": [
+  {
+   "name": "biblical-baby-names",
+   "path": "biblical-baby-names.csv",
+   "profile": "tabular-data-resource",
+   "title": "142 biblical and Christian baby names",
+   "description": "One row per name card.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "header": true
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Baby name in English.",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "slug",
+      "type": "string",
+      "description": "Lowercase web key for the name.",
+      "constraints": {
+       "required": true,
+       "unique": true,
+       "pattern": "[a-z-]+"
+      }
+     },
+     {
+      "name": "sex",
+      "type": "string",
+      "description": "Traditional usage in the tool's filter (Boy, Girl or Unisex). Empty for 20 additional names not in the facet filter.",
+      "constraints": {
+       "enum": [
+        "",
+        "Boy",
+        "Girl",
+        "Unisex"
+       ]
+      }
+     },
+     {
+      "name": "in_bible",
+      "type": "string",
+      "description": "Whether the name appears directly (\"yes\"), as a variant/root (\"form\") or does not appear in the Bible (\"no\").",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "yes",
+        "form",
+        "no"
+       ]
+      }
+     },
+     {
+      "name": "testament",
+      "type": "string",
+      "description": "Old, New or Both for faceted names linked to Scripture; empty otherwise.",
+      "constraints": {
+       "enum": [
+        "",
+        "Old",
+        "New",
+        "Both"
+       ]
+      }
+     },
+     {
+      "name": "themes",
+      "type": "string",
+      "description": "Facet themes separated by \"; \". Empty for the 20 additional names."
+     },
+     {
+      "name": "meaning",
+      "type": "string",
+      "description": "Short gloss of the name's meaning.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "origin",
+      "type": "string",
+      "description": "Linguistic origin and root.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "scripture_note",
+      "type": "string",
+      "description": "How the name relates to people, concepts or words in Scripture.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "verse_ref",
+      "type": "string",
+      "description": "Paired Bible verse reference.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "verse_text",
+      "type": "string",
+      "description": "Paired Bible verse in the Berean Standard Bible (public domain).",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "source_name",
+      "type": "string",
+      "description": "Etymological reference cited.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "source_url",
+      "type": "string",
+      "description": "Address of that etymological reference.",
+      "constraints": {
+       "required": true
+      },
+      "format": "uri"
+     },
+     {
+      "name": "article_url",
+      "type": "string",
+      "description": "Canonical English Christian Pure article for the name.",
+      "constraints": {
+       "required": true
+      },
+      "format": "uri"
+     }
+    ],
+    "primaryKey": "slug",
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "biblical-baby-names-json",
+   "path": "biblical-baby-names.json",
+   "profile": "data-resource",
+   "title": "Baby names as JSON",
+   "description": "The same 142 names as structured JSON.",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8"
+  }
+ ]
+}

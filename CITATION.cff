@@ -3,7 +3,7 @@ message: "If you use this data, we'd be grateful if you cited it as below. A cre
 type: dataset
 title: "Bible Data from Christian Pure"
 abstract: >-
-  Fourteen open datasets behind Christian Pure's free Bible and church tools: Paul's missionary
+  Twenty-one open datasets behind Christian Pure's free Bible and church tools: Paul's missionary
   journeys (stops, legs and places, as CSV and GeoJSON); 378 saints with their feast days in
   the Western and Orthodox calendars, patronages and sources; 22 Christian churches and
   traditions, and Protestants in general, on 55 questions, each answered from the church's
@@ -21,8 +21,8 @@ authors:
   - name: "Christian Pure"
     website: "https://christianpure.com/"
 doi: "10.5281/zenodo.24396556"
-version: "1.5.0"
-date-released: "2026-12-03"
+version: "1.6.0"
+date-released: "2026-12-09"
 license:
   - CC-BY-4.0
   - CC-BY-SA-4.0

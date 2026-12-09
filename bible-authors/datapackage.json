@@ -3,8 +3,8 @@
  "name": "christianpure-bible-authors",
  "title": "Who wrote each book of the Bible, and when: tradition and scholars side by side",
  "description": "For each of the 73 books of the Catholic Bible, 66 of them shared with Protestant Bibles: who tradition says wrote it and when, who scholars now say wrote it and when, why the two differ, and the sources for both. Dates are given in words and as a range of years. It is the data behind https://christianpure.com/learn/bible-authors/. CC BY 4.0.",
- "version": "1.5.0",
- "created": "2026-12-03T00:00:00Z",
+ "version": "1.6.0",
+ "created": "2026-12-09T00:00:00Z",
  "homepage": "https://christianpure.com/learn/bible-authors/",
  "licenses": [
   {

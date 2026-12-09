@@ -1,0 +1,264 @@
+{
+ "profile": "data-package",
+ "name": "how-the-apostles-died",
+ "title": "How the apostles died: places, coordinates and earliest written accounts",
+ "description": "What Scripture, early church writers (Clement, Heracleon, Irenaeus, Polycrates) and later traditions say about where and when each apostle died, with coordinates and distances from Jerusalem. It is the data behind https://christianpure.com/learn/disciples-fates-jesus-apostles-deaths/.",
+ "version": "1.6.0",
+ "created": "2026-12-09T00:00:00Z",
+ "homepage": "https://christianpure.com/learn/disciples-fates-jesus-apostles-deaths/",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0 International"
+  }
+ ],
+ "contributors": [
+  {
+   "title": "Christian Pure",
+   "role": "author",
+   "path": "https://christianpure.com/"
+  }
+ ],
+ "keywords": [
+  "apostles",
+  "early church",
+  "martyrdom",
+  "church history",
+  "GeoJSON"
+ ],
+ "sources": [
+  {
+   "title": "King James Version (Acts 1, Acts 12, Matthew 27, John 21; public domain)",
+   "path": "https://ebible.org/find/details.php?id=eng-kjv2006"
+  },
+  {
+   "title": "Wikidata (CC0 geographic coordinates)",
+   "path": "https://www.wikidata.org/"
+  }
+ ],
+ "resources": [
+  {
+   "name": "apostles",
+   "path": "apostles.csv",
+   "profile": "tabular-data-resource",
+   "title": "The apostles and the dates of the earliest accounts",
+   "description": "13 entries covering the Twelve, Matthias and Paul.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "header": true
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "order",
+      "type": "integer",
+      "description": "Display order outward from Jerusalem, 1 to 13.",
+      "constraints": {
+       "required": true,
+       "unique": true,
+       "minimum": 1,
+       "maximum": 13
+      }
+     },
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Short identifier.",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Apostle or paired apostles (Simon the Zealot and Jude).",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "evidence_tier",
+      "type": "string",
+      "description": "Earliest evidence level: \"scripture\" (New Testament), \"early\" (within two centuries) or \"late\" (centuries later).",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "scripture",
+        "early",
+        "late"
+       ]
+      }
+     },
+     {
+      "name": "death_year_early",
+      "type": "integer",
+      "description": "Early bound for year of death (AD), where historical sources date it."
+     },
+     {
+      "name": "death_year_late",
+      "type": "integer",
+      "description": "Late bound for year of death (AD), where historical sources date it."
+     },
+     {
+      "name": "first_written_early",
+      "type": "integer",
+      "description": "Early bound (AD) for the earliest surviving written mention of the death. Empty where no early date is assigned."
+     },
+     {
+      "name": "first_written_late",
+      "type": "integer",
+      "description": "Late bound (AD) for that earliest written account."
+     },
+     {
+      "name": "first_written_label",
+      "type": "string",
+      "description": "Human-readable summary of when the account was first written.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "places",
+      "type": "string",
+      "description": "Traditional place(s) of death separated by \"; \".",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "place_certainties",
+      "type": "string",
+      "description": "Either \"named\" (established place in tradition) or \"open\" (disputed or conflicting regions).",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "km_from_jerusalem",
+      "type": "integer",
+      "description": "Great-circle distance in kilometres from Jerusalem to the farthest named site.",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "subtitle",
+      "type": "string",
+      "description": "Short label used in the interactive map.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "summary",
+      "type": "string",
+      "description": "Christian Pure synthesis of Scripture, Patristic witnesses and later traditions.",
+      "constraints": {
+       "required": true
+      }
+     }
+    ],
+    "primaryKey": "id",
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "places",
+   "path": "places.csv",
+   "profile": "tabular-data-resource",
+   "title": "Traditional sites with coordinates",
+   "description": "12 places from Jerusalem to Mylapore.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "header": true
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Short place identifier.",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Place or traditional region in English.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitude in decimal degrees.",
+      "constraints": {
+       "required": true,
+       "minimum": -90,
+       "maximum": 90
+      }
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitude in decimal degrees.",
+      "constraints": {
+       "required": true,
+       "minimum": -180,
+       "maximum": 180
+      }
+     },
+     {
+      "name": "km_from_jerusalem",
+      "type": "integer",
+      "description": "Distance from Jerusalem in kilometres.",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "apostles",
+      "type": "string",
+      "description": "Apostles linked to this place separated by \"; \".",
+      "constraints": {
+       "required": true
+      }
+     }
+    ],
+    "primaryKey": "id",
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "places-geojson",
+   "path": "places.geojson",
+   "profile": "data-resource",
+   "title": "Traditional sites as GeoJSON",
+   "description": "The 12 points as GeoJSON.",
+   "format": "geojson",
+   "mediatype": "application/geo+json",
+   "encoding": "utf-8"
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "profile": "data-package",
+ "name": "mount-sinai-candidates",
+ "title": "Proposed locations of biblical Mount Sinai: coordinates, heights and arguments",
+ "description": "The nine mountains proposed as biblical Mount Sinai across Egypt, Jordan, Israel and Saudi Arabia: Wikidata/GeoNames coordinates, published elevations, proposers from the 4th century to the 21st, supporting arguments and main objections. It is the data behind https://christianpure.com/learn/where-is-mount-sinai/.",
+ "version": "1.6.0",
+ "created": "2026-12-09T00:00:00Z",
+ "homepage": "https://christianpure.com/learn/where-is-mount-sinai/",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0 International"
+  }
+ ],
+ "contributors": [
+  {
+   "title": "Christian Pure",
+   "role": "author",
+   "path": "https://christianpure.com/"
+  }
+ ],
+ "keywords": [
+  "Mount Sinai",
+  "Mount Horeb",
+  "Exodus geography",
+  "Middle East",
+  "GeoJSON"
+ ],
+ "sources": [
+  {
+   "title": "Wikidata (CC0 coordinates)",
+   "path": "https://www.wikidata.org/"
+  },
+  {
+   "title": "GeoNames (CC BY 4.0 coordinates and heights)",
+   "path": "https://www.geonames.org/"
+  }
+ ],
+ "resources": [
+  {
+   "name": "mount-sinai-candidates",
+   "path": "mount-sinai-candidates.csv",
+   "profile": "tabular-data-resource",
+   "title": "Nine proposed Mount Sinai peaks",
+   "description": "One row per proposed candidate mountain.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "header": true
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Short candidate identifier.",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Primary peak name shown on the 3D map.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "other_names",
+      "type": "string",
+      "description": "Alternative spellings and traditional names separated by \"; \"."
+     },
+     {
+      "name": "region",
+      "type": "string",
+      "description": "Geographic region and country.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitude in decimal degrees.",
+      "constraints": {
+       "required": true,
+       "minimum": 25,
+       "maximum": 35
+      }
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitude in decimal degrees.",
+      "constraints": {
+       "required": true,
+       "minimum": 30,
+       "maximum": 40
+      }
+     },
+     {
+      "name": "published_height_m",
+      "type": "integer",
+      "description": "Published elevation in metres above sea level where reported in standard sources."
+     },
+     {
+      "name": "first_proposed_label",
+      "type": "string",
+      "description": "Century or year the site was first proposed.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "first_proposed_year",
+      "type": "integer",
+      "description": "Numeric year (AD); century expressions use the first year of that century (500 for '6th c.').",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "proposers",
+      "type": "string",
+      "description": "Key proponents and years separated by \"; \".",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "coordinate_source",
+      "type": "string",
+      "description": "Open coordinate license/source (Wikidata CC0 or GeoNames CC BY 4.0).",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "evidence_summary",
+      "type": "string",
+      "description": "Arguments and observations put forward for the mountain.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "objections_summary",
+      "type": "string",
+      "description": "Main historical, geographical or archaeological objections.",
+      "constraints": {
+       "required": true
+      }
+     }
+    ],
+    "primaryKey": "id",
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "mount-sinai-candidates-geojson",
+   "path": "mount-sinai-candidates.geojson",
+   "profile": "data-resource",
+   "title": "Candidate peaks as GeoJSON",
+   "description": "Point features with coordinates and summaries.",
+   "format": "geojson",
+   "mediatype": "application/geo+json",
+   "encoding": "utf-8"
+  }
+ ]
+}
