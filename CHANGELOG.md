@@ -14,6 +14,8 @@ Seven new folders, all CC BY 4.0, expanding the release to 21 datasets across Ch
 
 The other fourteen folders match the live site with updated version metadata.
 
+This version's own DOI is [10.5281/zenodo.25008399](https://doi.org/10.5281/zenodo.25008399).
+
 ## 1.5.0, 3 December 2026
 
 Five new folders, all CC BY 4.0. Each is a table the site already offered as a download from its own page:
